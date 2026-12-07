@@ -1,8 +1,8 @@
 {
-  "snapshotId": "2026-12-06T17:57:51.507Z",
-  "updatedAt": "2026-12-06T17:57:51.507Z",
+  "snapshotId": "2026-12-07T00:22:02.651Z",
+  "updatedAt": "2026-12-07T00:22:02.651Z",
   "source": "CheapShark-derived LootRadar quality snapshot",
-  "qualifiedDealCount": 1549,
+  "qualifiedDealCount": 1644,
   "deals": [
     {
       "gameKey": "steam:785847",
@@ -26,6 +26,21 @@
       "dealScore": 95,
       "recommendation": "90% positive · 153.9K reviews · 90% off",
       "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2050650",
+      "title": "Resident Evil 4",
+      "salePrice": 9.24,
+      "normalPrice": 39.99,
+      "storeName": "Gamesplanet",
+      "dealId": "W4Nih0C8IxERiLTCt9ahetRSokGwUb%2B7%2FcYLCzWwSDM%3D",
+      "dealScore": 95,
+      "recommendation": "96% positive · 75.1K reviews · 77% off",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
       "free": false
     },
     {
@@ -58,17 +73,16 @@
       "free": false
     },
     {
-      "gameKey": "steam:2050650",
-      "title": "Resident Evil 4",
-      "salePrice": 9.99,
-      "normalPrice": 39.99,
-      "storeName": "Steam",
-      "dealId": "roh0QEP6cimHqAl5Z5AB1AEtfyDhGWTbhihZGYgZ3Pc%3D",
-      "dealScore": 94,
-      "recommendation": "96% positive · 75.1K reviews · 75% off",
+      "gameKey": "steam:582010",
+      "title": "MONSTER HUNTER: WORLD",
+      "salePrice": 7.26,
+      "normalPrice": 29.99,
+      "storeName": "Gamesplanet",
+      "dealId": "VDS5f3aPr6T0rdsGvWKTFdUl9XVYI2I9ZgfkMkFQIWg%3D",
+      "dealScore": 93,
+      "recommendation": "92% positive · 117K reviews · 76% off",
       "genres": [
-        "Action",
-        "Adventure"
+        "Action"
       ],
       "free": false
     },
@@ -109,7 +123,7 @@
       "storeName": "AllYouPlay",
       "dealId": "88kBT5HV9dx6ojdbFyPFfc9%2BF0kB2aFw6baokxziRaU%3D",
       "dealScore": 92,
-      "recommendation": "92% positive · 329.5K reviews · 75% off",
+      "recommendation": "92% positive · 329.7K reviews · 75% off",
       "genres": [
         "Action",
         "Adventure"
@@ -164,14 +178,28 @@
       "free": false
     },
     {
-      "gameKey": "steam:582010",
-      "title": "MONSTER HUNTER: WORLD",
-      "salePrice": 7.79,
-      "normalPrice": 29.99,
-      "storeName": "Steam",
-      "dealId": "9rEAnGTWcaZR0cqXYYp7FQhT3Mx84frZYQg6ENa5%2Fi0%3D",
+      "gameKey": "steam:1446780",
+      "title": "MONSTER HUNTER RISE",
+      "salePrice": 7.44,
+      "normalPrice": 39.99,
+      "storeName": "Gamesplanet",
+      "dealId": "Wiss%2FOAvoe3MV7214OmPR3GvyiaX08xJwNuBLb9Lld4%3D",
       "dealScore": 91,
-      "recommendation": "92% positive · 117K reviews · 74% off",
+      "recommendation": "87% positive · 35.4K reviews · 81% off",
+      "genres": [
+        "Action"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1196590",
+      "title": "Resident Evil Village",
+      "salePrice": 9.24,
+      "normalPrice": 39.99,
+      "storeName": "Gamesplanet",
+      "dealId": "lGF7iQSGZrwktNzDK%2FOsltV%2BlJXcrOE5iGuhwO6T688%3D",
+      "dealScore": 91,
+      "recommendation": "95% positive · 48.6K reviews · 77% off",
       "genres": [
         "Action"
       ],
@@ -186,7 +214,12 @@
       "dealId": "mwGjRgAKr%2B6Y4t8zH5Xt21dTTiIPRf5q%2BGP3IuI%2FuPU%3D",
       "dealScore": 91,
       "recommendation": "95% positive · 2.4K reviews · 100% off",
-      "genres": [],
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
       "free": true
     },
     {
@@ -319,34 +352,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:1446780",
-      "title": "MONSTER HUNTER RISE",
-      "salePrice": 7.99,
-      "normalPrice": 39.99,
-      "storeName": "Steam",
-      "dealId": "xzXjz2pXvWpSiaoh0UPpzEJjM6oAju2S3KZ23oV0tXw%3D",
-      "dealScore": 90,
-      "recommendation": "87% positive · 35.4K reviews · 80% off",
-      "genres": [
-        "Action"
-      ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:1196590",
-      "title": "Resident Evil Village",
-      "salePrice": 9.99,
-      "normalPrice": 39.99,
-      "storeName": "Steam",
-      "dealId": "0r0Xo9MBRmkDW4Mmi40vBo%2FDT20Q8HVoMMA15gwyAw4%3D",
-      "dealScore": 90,
-      "recommendation": "95% positive · 48.6K reviews · 75% off",
-      "genres": [
-        "Action"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:418240",
       "title": "Shadow Tactics: Blades of the Shogun",
       "salePrice": 3.49,
@@ -443,12 +448,12 @@
     {
       "gameKey": "steam:367500",
       "title": "Dragons Dogma: Dark Arisen",
-      "salePrice": 4.79,
+      "salePrice": 4.55,
       "normalPrice": 29.99,
-      "storeName": "Steam",
-      "dealId": "QL1VVhK4Jh1GQS0ASAxcwzrmhph6eAAxYAGaAn169TY%3D",
+      "storeName": "Gamesplanet",
+      "dealId": "ysKdl1OvJwsQiVWgb%2FOSOgg8gClSkTkrLRaoDMPe6gk%3D",
       "dealScore": 89,
-      "recommendation": "88% positive · 22.4K reviews · 84% off",
+      "recommendation": "88% positive · 22.4K reviews · 85% off",
       "genres": [
         "Action",
         "Adventure",
@@ -542,6 +547,18 @@
       "dealId": "hBzFkwXV5CCVfkjbLZexRx1fhOrxUk1Idvnte3OGtao%3D",
       "dealScore": 89,
       "recommendation": "88% positive · 88.8K reviews · 85% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "title:resident evil 2 biohazard re 2",
+      "title": "RESIDENT EVIL 2 / BIOHAZARD RE:2 Deluxe Edition",
+      "salePrice": 9.24,
+      "normalPrice": 49.99,
+      "storeName": "Gamesplanet",
+      "dealId": "%2Bj618StlJ0u9SG3nqHc3ZKdfrh52vBok5PE%2Fghd2aFw%3D",
+      "dealScore": 89,
+      "recommendation": "97% positive · 163.3K reviews · 82% off",
       "genres": [],
       "free": false
     },
@@ -652,6 +669,35 @@
       "free": false
     },
     {
+      "gameKey": "steam:1138850",
+      "title": "Heavenly Bodies",
+      "salePrice": 4.51,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "%2F5ssfAYhUOI1Cvp7%2BFOJUo7VHDgJnrysk9aPPtARmdA%3D",
+      "dealScore": 88,
+      "recommendation": "95% positive · 2.3K reviews · 77% off",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:686810",
+      "title": "Hell Let Loose",
+      "salePrice": 10.93,
+      "normalPrice": 49.99,
+      "storeName": "Gamesplanet",
+      "dealId": "fOCawyDYXRxOxo6wUBteFPVi7DwinY4yN1%2FonGOYXF0%3D",
+      "dealScore": 88,
+      "recommendation": "83% positive · 63.2K reviews · 78% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:1119980",
       "title": "In Sound Mind",
       "salePrice": 2.49,
@@ -663,6 +709,22 @@
       "genres": [
         "Action",
         "Indie"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1903620",
+      "title": "Killer Frequency",
+      "salePrice": 4.51,
+      "normalPrice": 24.99,
+      "storeName": "Gamesplanet",
+      "dealId": "4xem3ddXM3YJWMTFqM%2FCVp5aJnQhdXTKWZ%2BtX3LBBoA%3D",
+      "dealScore": 88,
+      "recommendation": "92% positive · 3.9K reviews · 82% off",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulation"
       ],
       "free": false
     },
@@ -770,6 +832,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:45760",
+      "title": "Ultra Street Fighter IV",
+      "salePrice": 3.73,
+      "normalPrice": 29.99,
+      "storeName": "Gamesplanet",
+      "dealId": "2k1iHZIVamMaeIML72kmPdWGf4NQ8jot82VwCgAExQg%3D",
+      "dealScore": 88,
+      "recommendation": "90% positive · 5.3K reviews · 88% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:320795",
       "title": "Batman: Arkham Collection",
       "salePrice": 9,
@@ -777,7 +851,7 @@
       "storeName": "AllYouPlay",
       "dealId": "j2EWLoH6rGkeQbaktt20QO78TT0AHhRAj4JjiPMOsOQ%3D",
       "dealScore": 87,
-      "recommendation": "94% positive · 234.6K reviews · 85% off",
+      "recommendation": "94% positive · 234.7K reviews · 85% off",
       "genres": [],
       "free": false
     },
@@ -813,6 +887,18 @@
         "Indie",
         "RPG"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1562430",
+      "title": "DREDGE",
+      "salePrice": 8.79,
+      "normalPrice": 24.99,
+      "storeName": "Gamesplanet",
+      "dealId": "%2Fb06Du6vrM%2BMjmFUF9UpLV1L4KCVLHjFTXOqJcb%2Fvmg%3D",
+      "dealScore": 87,
+      "recommendation": "96% positive · 33.4K reviews · 65% off",
+      "genres": [],
       "free": false
     },
     {
@@ -879,6 +965,39 @@
       "free": false
     },
     {
+      "gameKey": "steam:1277400",
+      "title": "Monster Hunter Stories 2: Wings of Ruin",
+      "salePrice": 9.24,
+      "normalPrice": 39.99,
+      "storeName": "Gamesplanet",
+      "dealId": "lOFSnJXc5qwsFlrZqQgOhfhopcsrjmimfKwmhBN2a5U%3D",
+      "dealScore": 87,
+      "recommendation": "92% positive · 3.9K reviews · 77% off",
+      "genres": [
+        "Adventure",
+        "RPG"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:814370",
+      "title": "Monster Sanctuary",
+      "salePrice": 4.51,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "nnMDbtTzp%2FINZwDzGGAi20kaTg8GYPmemiyLVChdszU%3D",
+      "dealScore": 87,
+      "recommendation": "92% positive · 5.1K reviews · 77% off",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:629760",
       "title": "MORDHAU",
       "salePrice": 5.59,
@@ -933,6 +1052,20 @@
       "genres": [
         "Action",
         "Adventure"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:952060",
+      "title": "RESIDENT EVIL 3",
+      "salePrice": 7.44,
+      "normalPrice": 39.99,
+      "storeName": "Gamesplanet",
+      "dealId": "aOTuulbe3Ztkn7W4WDMogYIfMWdHlu82lVUg2PINqNU%3D",
+      "dealScore": 87,
+      "recommendation": "83% positive · 33.8K reviews · 81% off",
+      "genres": [
+        "Action"
       ],
       "free": false
     },
@@ -1071,7 +1204,7 @@
       "storeName": "Steam",
       "dealId": "C%2FDkHSLityttjppyCSoq7fN09LOsQpHEAiZoV28KXQ8%3D",
       "dealScore": 87,
-      "recommendation": "97% positive · 9.8K reviews · 70% off",
+      "recommendation": "97% positive · 9.9K reviews · 70% off",
       "genres": [
         "Adventure",
         "Casual",
@@ -1285,6 +1418,21 @@
       "free": false
     },
     {
+      "gameKey": "steam:1154810",
+      "title": "Going Under",
+      "salePrice": 3.63,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "NRc6c88cRNs1wGPneQI7onCg8x0sWsKSouE7%2FYTodVc%3D",
+      "dealScore": 86,
+      "recommendation": "92% positive · 2.2K reviews · 82% off",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:601840",
       "title": "Griftlands",
       "salePrice": 5.99,
@@ -1434,6 +1582,23 @@
       "free": false
     },
     {
+      "gameKey": "steam:448510",
+      "title": "Overcooked",
+      "salePrice": 3.86,
+      "normalPrice": 16.99,
+      "storeName": "Gamesplanet",
+      "dealId": "fsWdvGp1BXLWssuU4i%2B0w3IH1DMVNQz39tYAQVd7714%3D",
+      "dealScore": 86,
+      "recommendation": "91% positive · 4.8K reviews · 77% off",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:1282100",
       "title": "Remnant II",
       "salePrice": 9.99,
@@ -1466,20 +1631,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:952060",
-      "title": "RESIDENT EVIL 3",
-      "salePrice": 7.99,
-      "normalPrice": 39.99,
-      "storeName": "Steam",
-      "dealId": "0rTDzmpOVo78zA8%2FuNb%2Fam%2FemPjTpF52W4nR0xLgP4Y%3D",
-      "dealScore": 86,
-      "recommendation": "83% positive · 33.8K reviews · 80% off",
-      "genres": [
-        "Action"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:21690",
       "title": "Resident Evil 5",
       "salePrice": 4.99,
@@ -1492,6 +1643,33 @@
         "Action",
         "Adventure"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:418370",
+      "title": "Resident Evil 7 Biohazard",
+      "salePrice": 7.44,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "SKmviqdvEKCHY6orOfOw0cjcfwHQAs00pQRX7GHWCts%3D",
+      "dealScore": 86,
+      "recommendation": "94% positive · 34.4K reviews · 63% off",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "title:resident evil village",
+      "title": "Resident Evil Village Gold Edition",
+      "salePrice": 13.75,
+      "normalPrice": 49.99,
+      "storeName": "Gamesplanet",
+      "dealId": "rVal5Oj9V9eiGj%2BoKnYO8irPnLhYF9rrQGTD7Rjf97k%3D",
+      "dealScore": 86,
+      "recommendation": "92% positive · 85.2K reviews · 72% off",
+      "genres": [],
       "free": false
     },
     {
@@ -1745,6 +1923,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:431240",
+      "title": "Golf With Your Friends",
+      "salePrice": 3.41,
+      "normalPrice": 14.99,
+      "storeName": "Gamesplanet",
+      "dealId": "xNx3pNDPqXMqXWxaivz4%2BwC1UtRwfW2emavRRKysPdU%3D",
+      "dealScore": 85,
+      "recommendation": "88% positive · 37.7K reviews · 77% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:815370",
       "title": "Green Hell",
       "salePrice": 2.5,
@@ -1752,7 +1942,7 @@
       "storeName": "GamersGate",
       "dealId": "o2HLXnDjRRowq0jX0%2FvAAptv7p7ob6ezI%2BXCugBRELg%3D",
       "dealScore": 85,
-      "recommendation": "85% positive · 27.8K reviews · 90% off",
+      "recommendation": "85% positive · 27.9K reviews · 90% off",
       "genres": [
         "Action",
         "Adventure",
@@ -1816,6 +2006,22 @@
       "recommendation": "85% positive · 7K reviews · 90% off",
       "genres": [
         "Action"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:243970",
+      "title": "Invisible Inc.",
+      "salePrice": 4.99,
+      "normalPrice": 19.99,
+      "storeName": "Steam",
+      "dealId": "clc%2F0HiRJFu1zYOoJLl7qaxFOJa4dL534%2Fg2cy6uxLU%3D",
+      "dealScore": 85,
+      "recommendation": "90% positive · 3.6K reviews · 75% off",
+      "genres": [
+        "Action",
+        "Indie",
+        "Strategy"
       ],
       "free": false
     },
@@ -1910,6 +2116,21 @@
       "free": false
     },
     {
+      "gameKey": "steam:1061910",
+      "title": "Metal: Hellsinger",
+      "salePrice": 7.63,
+      "normalPrice": 29.99,
+      "storeName": "Gamesplanet",
+      "dealId": "pi1cs4owMH6KfGXbO0CDM5zoO0UABO5HySa5YN2jaVw%3D",
+      "dealScore": 85,
+      "recommendation": "96% positive · 7.8K reviews · 75% off",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:412020",
       "title": "Metro Exodus",
       "salePrice": 2.99,
@@ -1938,18 +2159,15 @@
       "free": false
     },
     {
-      "gameKey": "steam:1277400",
-      "title": "Monster Hunter Stories 2: Wings of Ruin",
-      "salePrice": 9.99,
-      "normalPrice": 39.99,
-      "storeName": "Steam",
-      "dealId": "qAGJGzDzCe3YZ9U%2Fm%2FsyY9BqXV3rnj6gMVGwOyY3xlA%3D",
+      "gameKey": "steam:692569",
+      "title": "Monster Hunter Rise and Sunbreak",
+      "salePrice": 8.88,
+      "normalPrice": 59.99,
+      "storeName": "Gamesplanet",
+      "dealId": "BM8yVMRe9T%2BWW790scVp%2BV3OxjCzf%2BeKqxV1MlgdRyQ%3D",
       "dealScore": 85,
-      "recommendation": "92% positive · 3.9K reviews · 75% off",
-      "genres": [
-        "Adventure",
-        "RPG"
-      ],
+      "recommendation": "83% positive · 87K reviews · 85% off",
+      "genres": [],
       "free": false
     },
     {
@@ -2067,6 +2285,33 @@
       "free": false
     },
     {
+      "gameKey": "steam:1252652",
+      "title": "Resident Evil 7 Gold Edition and Village Gold Edition",
+      "salePrice": 17.99,
+      "normalPrice": 59.99,
+      "storeName": "Gamesplanet",
+      "dealId": "KpZw8OeXxq8UgFfO4VAyJUw7E8PqzrgEnqQblQMg748%3D",
+      "dealScore": 85,
+      "recommendation": "94% positive · 209.4K reviews · 70% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:3764200",
+      "title": "Resident Evil Requiem",
+      "salePrice": 35.99,
+      "normalPrice": 69.99,
+      "storeName": "Gamesplanet",
+      "dealId": "pFDKYpvS4srCk0VK%2BT4uYiopNn0fqHTEbEffaY4Ulag%3D",
+      "dealScore": 85,
+      "recommendation": "96% positive · 59K reviews · 49% off",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:418460",
       "title": "Rising Storm 2: Vietnam",
       "salePrice": 4.99,
@@ -2158,6 +2403,24 @@
         "Indie",
         "RPG",
         "Simulation"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:298630",
+      "title": "The Escapists",
+      "salePrice": 3.28,
+      "normalPrice": 17.99,
+      "storeName": "Gamesplanet",
+      "dealId": "Ul%2BVjaT8baYk2QboSvINHSkCWQott%2FvKlu9LNm0xlHA%3D",
+      "dealScore": 85,
+      "recommendation": "89% positive · 9.4K reviews · 82% off",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Simulation",
+        "Strategy"
       ],
       "free": false
     },
@@ -2304,7 +2567,7 @@
       "storeName": "Steam",
       "dealId": "bMu6eb4IYk5vDTlH%2FlgaSwGEyT%2B86NrFLosCsQLaaZY%3D",
       "dealScore": 84,
-      "recommendation": "91% positive · 908 reviews · 80% off",
+      "recommendation": "91% positive · 909 reviews · 80% off",
       "genres": [
         "Adventure",
         "Indie"
@@ -2351,18 +2614,6 @@
         "Action",
         "Massively Multiplayer"
       ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:1562430",
-      "title": "DREDGE",
-      "salePrice": 9.99,
-      "normalPrice": 24.99,
-      "storeName": "Steam",
-      "dealId": "8viGaExCDZHMfmB4F68JX6NBiEYb37dr8Z%2Bg3uMEA%2Fc%3D",
-      "dealScore": 84,
-      "recommendation": "96% positive · 33.4K reviews · 60% off",
-      "genres": [],
       "free": false
     },
     {
@@ -2628,6 +2879,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:1335790",
+      "title": "Operation: Tango",
+      "salePrice": 4.51,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "Iwa%2FtZsQOdbsMFMn3iYh0qTcbeKpM68HkGsHs7MosiY%3D",
+      "dealScore": 84,
+      "recommendation": "91% positive · 2.3K reviews · 77% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:728880",
       "title": "Overcooked! 2",
       "salePrice": 6.49,
@@ -2656,18 +2919,6 @@
         "Simulation",
         "Strategy"
       ],
-      "free": false
-    },
-    {
-      "gameKey": "title:resident evil 2 biohazard re 2",
-      "title": "RESIDENT EVIL 2 / BIOHAZARD RE:2 Deluxe Edition",
-      "salePrice": 10,
-      "normalPrice": 49.99,
-      "storeName": "GamersGate",
-      "dealId": "NZjD2zAv7SWrvJHL4U4tihJPR38niS8FAUoQcKFVcXQ%3D",
-      "dealScore": 84,
-      "recommendation": "97% positive · 163.3K reviews · 80% off",
-      "genres": [],
       "free": false
     },
     {
@@ -3005,6 +3256,21 @@
       "free": false
     },
     {
+      "gameKey": "steam:327030",
+      "title": "Worms W.M.D",
+      "salePrice": 5.36,
+      "normalPrice": 29.99,
+      "storeName": "Gamesplanet",
+      "dealId": "JrDBKjKkctMdsWEGLGKQXDqnNpMg%2FTyN5OZGM98XqTg%3D",
+      "dealScore": 84,
+      "recommendation": "83% positive · 4.9K reviews · 82% off",
+      "genres": [
+        "Action",
+        "Strategy"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:694280",
       "title": "Zombie Army 4: Dead War",
       "salePrice": 2.5,
@@ -3079,6 +3345,23 @@
       "recommendation": "91% positive · 1K reviews · 90% off",
       "genres": [
         "Action",
+        "Strategy"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:761620",
+      "title": "Beholder 2",
+      "salePrice": 1.79,
+      "normalPrice": 17.99,
+      "storeName": "Steam",
+      "dealId": "J3sW%2BauwYqn7qMPW5EMom4W9doRLGVBk9YFivi1e00s%3D",
+      "dealScore": 83,
+      "recommendation": "81% positive · 1.1K reviews · 90% off",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulation",
         "Strategy"
       ],
       "free": false
@@ -3338,6 +3621,21 @@
       "free": false
     },
     {
+      "gameKey": "steam:1798010",
+      "title": "Mega Man Battle Network Legacy Collection Vol. 1",
+      "salePrice": 9.24,
+      "normalPrice": 39.99,
+      "storeName": "Gamesplanet",
+      "dealId": "tONFkSMoHExqbpXj0BcHzj8UWT2gmyxMBK%2FtGwi58Ts%3D",
+      "dealScore": 83,
+      "recommendation": "87% positive · 1.3K reviews · 77% off",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:64000",
       "title": "Men of War: Assault Squad",
       "salePrice": 1,
@@ -3365,6 +3663,32 @@
         "Simulation",
         "Strategy"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2356560",
+      "title": "Monster Hunter Stories",
+      "salePrice": 9.15,
+      "normalPrice": 29.99,
+      "storeName": "Gamesplanet",
+      "dealId": "bAEgJsiWB%2FQXugSsac5WG2kq0HfeCchI7f2ugJa1Ux4%3D",
+      "dealScore": 83,
+      "recommendation": "90% positive · 1.7K reviews · 69% off",
+      "genres": [
+        "RPG"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:996770",
+      "title": "Moving Out",
+      "salePrice": 4.51,
+      "normalPrice": 24.99,
+      "storeName": "Gamesplanet",
+      "dealId": "kjjT5I6GH%2FCaCrs0AfrCsshwREBHm%2BPqUYlmGIqbPL4%3D",
+      "dealScore": 83,
+      "recommendation": "82% positive · 1.7K reviews · 82% off",
+      "genres": [],
       "free": false
     },
     {
@@ -3443,6 +3767,23 @@
       "genres": [
         "Action",
         "Indie"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:787810",
+      "title": "Rogue Heroes: Ruins of Tasos",
+      "salePrice": 3.63,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "hKAb1V4W5atjlosu1gZIRT2q%2F7KktQR%2FDXv5q%2FJAAp0%3D",
+      "dealScore": 83,
+      "recommendation": "80% positive · 1.5K reviews · 82% off",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
       ],
       "free": false
     },
@@ -3565,22 +3906,6 @@
       "recommendation": "94% positive · 734 reviews · 75% off",
       "genres": [
         "Action",
-        "Indie"
-      ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:1458300",
-      "title": "The Gap",
-      "salePrice": 3.99,
-      "normalPrice": 19.99,
-      "storeName": "Steam",
-      "dealId": "EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D",
-      "dealScore": 83,
-      "recommendation": "94% positive · 157 reviews · 80% off",
-      "genres": [
-        "Adventure",
-        "Casual",
         "Indie"
       ],
       "free": false
@@ -3709,17 +4034,44 @@
       "free": false
     },
     {
-      "gameKey": "steam:327030",
-      "title": "Worms W.M.D",
-      "salePrice": 5.99,
-      "normalPrice": 29.99,
-      "storeName": "Steam",
-      "dealId": "N49tNWsADTsF1jkMszyDgaz57jdxqX3PDAeduTUUFw0%3D",
+      "gameKey": "steam:217200",
+      "title": "Worms Armageddon",
+      "salePrice": 2.74,
+      "normalPrice": 14.99,
+      "storeName": "Gamesplanet",
+      "dealId": "NLaiEMwEHShCrx%2F6mxNJPj5MiroaM7X2sO8YFbCuEtQ%3D",
       "dealScore": 83,
-      "recommendation": "83% positive · 4.9K reviews · 80% off",
+      "recommendation": "93% positive · 3.7K reviews · 82% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:22600",
+      "title": "Worms Reloaded",
+      "salePrice": 3.63,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "2neenlt%2F6klWub43qlAi%2FI0x7ApTEktl8w2yIQcrfZ4%3D",
+      "dealScore": 83,
+      "recommendation": "85% positive · 2K reviews · 82% off",
+      "genres": [
+        "Strategy"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:308420",
+      "title": "Ziggurat",
+      "salePrice": 2.25,
+      "normalPrice": 14.99,
+      "storeName": "GOG",
+      "dealId": "vj6srtjpWVQ8Bik1AC0pZIM080AXsoUSda21CCIT9NU%3D",
+      "dealScore": 83,
+      "recommendation": "86% positive · 2K reviews · 85% off",
       "genres": [
         "Action",
-        "Strategy"
+        "Indie",
+        "RPG"
       ],
       "free": false
     },
@@ -3803,7 +4155,7 @@
       "storeName": "Steam",
       "dealId": "A8vrCZHkLpInWONzr3kR2onzFmF%2FcLF73SJlBwtQ4GY%3D",
       "dealScore": 82,
-      "recommendation": "84% positive · 813 reviews · 75% off",
+      "recommendation": "84% positive · 814 reviews · 75% off",
       "genres": [
         "Action",
         "Adventure",
@@ -3829,6 +4181,18 @@
         "Indie",
         "Simulation"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2835570",
+      "title": "Buckshot Roulette",
+      "salePrice": 1.49,
+      "normalPrice": 2.99,
+      "storeName": "Steam",
+      "dealId": "XXr1ofGhno9P2bAxbATg9%2BNKiMdFFCt3iqEfTNZL2aU%3D",
+      "dealScore": 82,
+      "recommendation": "95% positive · 37.3K reviews · 50% off",
+      "genres": [],
       "free": false
     },
     {
@@ -3958,6 +4322,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:631510",
+      "title": "Devil May Cry HD Collection",
+      "salePrice": 9.15,
+      "normalPrice": 29.99,
+      "storeName": "Gamesplanet",
+      "dealId": "7rq0%2FhIVnT0Hg%2FhyoaERBx2qimLxJTnepJbwkRlf8xE%3D",
+      "dealScore": 82,
+      "recommendation": "93% positive · 9.4K reviews · 69% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:954650",
       "title": "Druidstone: The Secret of the Menhir Forest",
       "salePrice": 3.75,
@@ -4022,6 +4398,20 @@
       "free": false
     },
     {
+      "gameKey": "steam:1032670",
+      "title": "FOCUS on YOU",
+      "salePrice": 3.99,
+      "normalPrice": 39.99,
+      "storeName": "Steam",
+      "dealId": "DQ92mPitG9yjiyMIoCA3WMAGcXdSfN%2BgpetsiFD5ylU%3D",
+      "dealScore": 82,
+      "recommendation": "91% positive · 793 reviews · 90% off",
+      "genres": [
+        "Adventure"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:1593500",
       "title": "God of War",
       "salePrice": 24.99,
@@ -4031,6 +4421,22 @@
       "dealScore": 82,
       "recommendation": "96% positive · 61.7K reviews · 50% off",
       "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:275390",
+      "title": "Guacamelee! Super Turbo Championship Edition",
+      "salePrice": 3.75,
+      "normalPrice": 14.99,
+      "storeName": "GOG",
+      "dealId": "IoKdc9Aq%2Bap6HUobteuxBSBW%2BFpj1DjFX5crX82xR%2FY%3D",
+      "dealScore": 82,
+      "recommendation": "92% positive · 1.3K reviews · 75% off",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
       "free": false
     },
     {
@@ -4046,6 +4452,18 @@
         "Action",
         "Adventure"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:677120",
+      "title": "Heroes of Hammerwatch",
+      "salePrice": 2.74,
+      "normalPrice": 11.99,
+      "storeName": "Gamesplanet",
+      "dealId": "Z4DaToD7KavX1HHN4aQl9oah%2B71LrgMA%2BN89q73GLKY%3D",
+      "dealScore": 82,
+      "recommendation": "88% positive · 4.7K reviews · 77% off",
+      "genres": [],
       "free": false
     },
     {
@@ -4170,6 +4588,21 @@
       "free": false
     },
     {
+      "gameKey": "steam:818320",
+      "title": "LEGO The Incredibles",
+      "salePrice": 2,
+      "normalPrice": 39.99,
+      "storeName": "AllYouPlay",
+      "dealId": "F5ZOjM5wg0U8t7aZ80fUv1f9wgsa9nQLX6KKJC%2BgjUg%3D",
+      "dealScore": 82,
+      "recommendation": "90% positive · 1.7K reviews · 95% off",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:397350",
       "title": "Lords of the Realm II",
       "salePrice": 0.72,
@@ -4185,32 +4618,31 @@
       "free": false
     },
     {
-      "gameKey": "steam:1798010",
-      "title": "Mega Man Battle Network Legacy Collection Vol. 1",
-      "salePrice": 9.99,
-      "normalPrice": 39.99,
-      "storeName": "Steam",
-      "dealId": "ni%2Bt1OBi6LdlZU8upfNSfc3kwLAwe4H8Kba339DP5m8%3D",
+      "gameKey": "steam:2634890",
+      "title": "MARVEL vs. CAPCOM Fighting Collection: Arcade Classics",
+      "salePrice": 18.26,
+      "normalPrice": 49.99,
+      "storeName": "Gamesplanet",
+      "dealId": "yQnxY9%2BRnppUSicKBhg8Fdq2TxkP5cY6p6Z0vbBTZgc%3D",
       "dealScore": 82,
-      "recommendation": "87% positive · 1.3K reviews · 75% off",
+      "recommendation": "93% positive · 1.7K reviews · 63% off",
       "genres": [
-        "Action",
-        "RPG"
+        "Action"
       ],
       "free": false
     },
     {
-      "gameKey": "steam:1061910",
-      "title": "Metal: Hellsinger",
-      "salePrice": 7.19,
-      "normalPrice": 29.99,
-      "storeName": "Fanatical",
-      "dealId": "wq5pPwMTKJ0tkpRO5QjIeKaPj8MQztJI1BJ2CIujzGw%3D",
+      "gameKey": "steam:1798020",
+      "title": "Mega Man Battle Network Legacy Collection Vol. 2",
+      "salePrice": 9.24,
+      "normalPrice": 39.99,
+      "storeName": "Gamesplanet",
+      "dealId": "J8DqdCWFCb9bfv6QwlUI9lWhpwO5g8N1wxRDwpZLJso%3D",
       "dealScore": 82,
-      "recommendation": "96% positive · 7.8K reviews · 76% off",
+      "recommendation": "87% positive · 523 reviews · 77% off",
       "genres": [
         "Action",
-        "Adventure"
+        "RPG"
       ],
       "free": false
     },
@@ -4428,20 +4860,16 @@
       "free": false
     },
     {
-      "gameKey": "steam:298630",
-      "title": "The Escapists",
-      "salePrice": 3.59,
-      "normalPrice": 17.99,
-      "storeName": "GOG",
-      "dealId": "mpaDvNMGWIkNmOjiFP9O5xsioBeJ2T8d6U%2F8W30CRvQ%3D",
+      "gameKey": "steam:1158850",
+      "title": "The Great Ace Attorney Chronicles",
+      "salePrice": 14.65,
+      "normalPrice": 39.99,
+      "storeName": "Gamesplanet",
+      "dealId": "GR%2B%2F6TWgqLo0smHgnCJwkr7F%2FjhHX19Ee5xg2rJbr5Q%3D",
       "dealScore": 82,
-      "recommendation": "89% positive · 9.4K reviews · 80% off",
+      "recommendation": "93% positive · 3.4K reviews · 63% off",
       "genres": [
-        "Action",
-        "Adventure",
-        "Indie",
-        "Simulation",
-        "Strategy"
+        "Adventure"
       ],
       "free": false
     },
@@ -4535,14 +4963,14 @@
       "free": false
     },
     {
-      "gameKey": "steam:22600",
-      "title": "Worms Reloaded",
-      "salePrice": 3.99,
-      "normalPrice": 19.99,
-      "storeName": "Steam",
-      "dealId": "7RNljMxtPHMG8%2FVCS2w%2Biyz75Xh0yz%2FLA%2FhlLT98%2F80%3D",
+      "gameKey": "steam:200170",
+      "title": "Worms Revolution",
+      "salePrice": 2.74,
+      "normalPrice": 14.99,
+      "storeName": "Gamesplanet",
+      "dealId": "B2JpWaseQwIF9gzIgkFdB%2B3s8T3z3PcAJddxOf2rePQ%3D",
       "dealScore": 82,
-      "recommendation": "85% positive · 2K reviews · 80% off",
+      "recommendation": "83% positive · 2.2K reviews · 82% off",
       "genres": [
         "Strategy"
       ],
@@ -4556,7 +4984,7 @@
       "storeName": "GOG",
       "dealId": "9oXV96u8jqQARyKadSBKME%2B4RgJi1fGmkLd5TSeTiCE%3D",
       "dealScore": 82,
-      "recommendation": "85% positive · 5.3K reviews · 85% off",
+      "recommendation": "85% positive · 5.4K reviews · 85% off",
       "genres": [
         "Adventure",
         "Casual",
@@ -4620,6 +5048,24 @@
       "genres": [
         "Action",
         "Adventure"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1663040",
+      "title": "Amber Isle",
+      "salePrice": 5.58,
+      "normalPrice": 24.99,
+      "storeName": "Gamesplanet",
+      "dealId": "S2biVaqBvkLs6t4Vxzay0jNCOXyB3xanYrfbT8aLpLE%3D",
+      "dealScore": 81,
+      "recommendation": "81% positive · 1.8K reviews · 78% off",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation"
       ],
       "free": false
     },
@@ -4760,6 +5206,35 @@
       "free": false
     },
     {
+      "gameKey": "steam:45740",
+      "title": "Dead Rising 2",
+      "salePrice": 4.73,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "uvpv85LYou81Pom4ynLIogYLCWzcJTkbUAZA2d%2BcJAQ%3D",
+      "dealScore": 81,
+      "recommendation": "77% positive · 3.6K reviews · 76% off",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:265550",
+      "title": "Dead Rising 3: Apocalypse Edition",
+      "salePrice": 5.63,
+      "normalPrice": 29.99,
+      "storeName": "Gamesplanet",
+      "dealId": "v6OmppUghbuGrNTRBejbiSe5R1W%2F4YNwQ7VISqzGdpE%3D",
+      "dealScore": 81,
+      "recommendation": "76% positive · 6.1K reviews · 81% off",
+      "genres": [
+        "Action"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:310510",
       "title": "Deathtrap",
       "salePrice": 1.69,
@@ -4836,23 +5311,6 @@
       "genres": [
         "Adventure",
         "Indie"
-      ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:582270",
-      "title": "Everything",
-      "salePrice": 1.49,
-      "normalPrice": 14.99,
-      "storeName": "Steam",
-      "dealId": "kRObGZLn4nmp1yy4uTd69iobtPC4nWuqjsxPKS3MPqI%3D",
-      "dealScore": 81,
-      "recommendation": "84% positive · 2.3K reviews · 90% off",
-      "genres": [
-        "Casual",
-        "Indie",
-        "RPG",
-        "Simulation"
       ],
       "free": false
     },
@@ -4934,6 +5392,21 @@
       "free": false
     },
     {
+      "gameKey": "steam:704270",
+      "title": "Generation Zero",
+      "salePrice": 3.24,
+      "normalPrice": 24.99,
+      "storeName": "Steam",
+      "dealId": "5adLZGpvEQfGbKgKWfIksFpvn0yTJJDJ8eZJD9C45l4%3D",
+      "dealScore": 81,
+      "recommendation": "76% positive · 18.5K reviews · 87% off",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:2144740",
       "title": "Ghostrunner 2",
       "salePrice": 8,
@@ -4962,14 +5435,14 @@
       "free": false
     },
     {
-      "gameKey": "steam:275390",
-      "title": "Guacamelee! Super Turbo Championship Edition",
-      "salePrice": 3.74,
-      "normalPrice": 14.99,
-      "storeName": "Steam",
-      "dealId": "cGz5CbKFO5Lm2Vy%2Bu7r62%2FXEihHmMQ5we0%2BZ4nJ06gE%3D",
+      "gameKey": "steam:1311070",
+      "title": "Greak: Memories of Azur",
+      "salePrice": 3.63,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "CRUWSFT6GJPMpGF0oGi2WmhjgawgtQhcdO5olQhoTXk%3D",
       "dealScore": 81,
-      "recommendation": "92% positive · 1.3K reviews · 75% off",
+      "recommendation": "80% positive · 1K reviews · 82% off",
       "genres": [
         "Action",
         "Adventure",
@@ -5033,6 +5506,22 @@
       "free": false
     },
     {
+      "gameKey": "steam:1839880",
+      "title": "King Of The Castle",
+      "salePrice": 3.09,
+      "normalPrice": 9.99,
+      "storeName": "Gamesplanet",
+      "dealId": "XAoQg%2BR3EfbZZ9I%2BUDWhoO0Dg%2FAAXeS1fYLwX3Jf3FY%3D",
+      "dealScore": 81,
+      "recommendation": "89% positive · 1.4K reviews · 69% off",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:39993",
       "title": "King's Bounty Collector's Pack",
       "salePrice": 3.75,
@@ -5091,7 +5580,7 @@
       "storeName": "GOG",
       "dealId": "fbIDp322oPBKsGIGvvO8Ja4f7Wev9gk5JLSrvFjtAXo%3D",
       "dealScore": 81,
-      "recommendation": "95% positive · 789 reviews · 70% off",
+      "recommendation": "95% positive · 790 reviews · 70% off",
       "genres": [
         "Action",
         "Adventure"
@@ -5113,21 +5602,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:818320",
-      "title": "LEGO The Incredibles",
-      "salePrice": 2,
-      "normalPrice": 39.99,
-      "storeName": "AllYouPlay",
-      "dealId": "F5ZOjM5wg0U8t7aZ80fUv1f9wgsa9nQLX6KKJC%2BgjUg%3D",
-      "dealScore": 81,
-      "recommendation": "89% positive · 1.6K reviews · 95% off",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:629820",
       "title": "Maneater",
       "salePrice": 7.99,
@@ -5140,21 +5614,6 @@
         "Action",
         "Adventure",
         "Indie",
-        "RPG"
-      ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:1798020",
-      "title": "Mega Man Battle Network Legacy Collection Vol. 2",
-      "salePrice": 9.99,
-      "normalPrice": 39.99,
-      "storeName": "Steam",
-      "dealId": "0BkPqfbdP9pyGccfJYh0P%2FMzHn21xDm994UCvHfQ6To%3D",
-      "dealScore": 81,
-      "recommendation": "87% positive · 523 reviews · 75% off",
-      "genres": [
-        "Action",
         "RPG"
       ],
       "free": false
@@ -5185,6 +5644,33 @@
         "Adventure",
         "Indie"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:760060",
+      "title": "Mutant Year Zero: Road to Eden",
+      "salePrice": 8.75,
+      "normalPrice": 34.99,
+      "storeName": "Gamesplanet",
+      "dealId": "QO0cLBVNKwW932h9rzxkWH99osGqRnSIC6I2q54TE1M%3D",
+      "dealScore": 81,
+      "recommendation": "88% positive · 6.5K reviews · 75% off",
+      "genres": [
+        "RPG",
+        "Strategy"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1069530",
+      "title": "Narita Boy",
+      "salePrice": 4.51,
+      "normalPrice": 24.99,
+      "storeName": "Gamesplanet",
+      "dealId": "9vRSp%2BmPE9J7lVxUhhDqokb7JZdIOG72HQ35gQ3pP6k%3D",
+      "dealScore": 81,
+      "recommendation": "79% positive · 1.2K reviews · 82% off",
+      "genres": [],
       "free": false
     },
     {
@@ -5322,6 +5808,21 @@
       "free": false
     },
     {
+      "gameKey": "steam:222480",
+      "title": "Resident Evil: Revelations",
+      "salePrice": 4.73,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "sYwLFv2WL8sgBEufWGc%2FufwCwXkLlcOCK9w%2BOxs%2FCeI%3D",
+      "dealScore": 81,
+      "recommendation": "77% positive · 4.5K reviews · 76% off",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:762610",
       "title": "Russian Subway Dogs",
       "salePrice": 3.74,
@@ -5443,6 +5944,21 @@
       "free": false
     },
     {
+      "gameKey": "steam:1364780",
+      "title": "Street Fighter 6",
+      "salePrice": 18.26,
+      "normalPrice": 39.99,
+      "storeName": "Gamesplanet",
+      "dealId": "yL3KAuzPooC7p%2F7UTteZBxdLKnSPNAtWeUKnbjX%2FY9Q%3D",
+      "dealScore": 81,
+      "recommendation": "83% positive · 21.4K reviews · 54% off",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:848450",
       "title": "Subnautica Below Zero",
       "salePrice": 12,
@@ -5522,6 +6038,20 @@
       "free": false
     },
     {
+      "gameKey": "steam:1343240",
+      "title": "Thymesia",
+      "salePrice": 5.58,
+      "normalPrice": 24.99,
+      "storeName": "Gamesplanet",
+      "dealId": "mE4MPVqRh8OBUChcr4sfx3NUurwPEIsnzxP8AR1IXvs%3D",
+      "dealScore": 81,
+      "recommendation": "81% positive · 3.7K reviews · 78% off",
+      "genres": [
+        "Action"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:8140",
       "title": "Tomb Raider: Underworld",
       "salePrice": 0.99,
@@ -5534,6 +6064,18 @@
         "Action",
         "Adventure"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:357190",
+      "title": "ULTIMATE MARVEL VS. CAPCOM 3",
+      "salePrice": 6.99,
+      "normalPrice": 24.99,
+      "storeName": "Gamesplanet",
+      "dealId": "%2Bhw%2B1f4vCf4WozOLaUXDWY6bNqtqaLihkr6NgPGNp5g%3D",
+      "dealScore": 81,
+      "recommendation": "92% positive · 4.3K reviews · 72% off",
+      "genres": [],
       "free": false
     },
     {
@@ -5567,14 +6109,14 @@
       "free": false
     },
     {
-      "gameKey": "steam:200170",
-      "title": "Worms Revolution",
-      "salePrice": 2.99,
+      "gameKey": "steam:70600",
+      "title": "Worms Ultimate Mayhem",
+      "salePrice": 2.74,
       "normalPrice": 14.99,
-      "storeName": "Steam",
-      "dealId": "wMQUyvWqpwNxZszrBnFYoHlB3Y1bAE4zvwxDq1%2B12IM%3D",
+      "storeName": "Gamesplanet",
+      "dealId": "URFT2gwLuDGVzeTryFIkwQxxRgew02fGbvd5IfNJlBo%3D",
       "dealScore": 81,
-      "recommendation": "83% positive · 2.2K reviews · 80% off",
+      "recommendation": "87% positive · 1.7K reviews · 82% off",
       "genres": [
         "Strategy"
       ],
@@ -5810,35 +6352,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:45740",
-      "title": "Dead Rising 2",
-      "salePrice": 4.99,
-      "normalPrice": 19.99,
-      "storeName": "Steam",
-      "dealId": "INKXJg34rmncuIhQpXnH7QzKh2y%2BeI1YlRwH%2B0klCPc%3D",
-      "dealScore": 80,
-      "recommendation": "77% positive · 3.6K reviews · 75% off",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:265550",
-      "title": "Dead Rising 3: Apocalypse Edition",
-      "salePrice": 5.99,
-      "normalPrice": 29.99,
-      "storeName": "Steam",
-      "dealId": "7sYrd%2BL9UQPCjePcEJybfXXCLfcVxpRwCyYiKj2UMUs%3D",
-      "dealScore": 80,
-      "recommendation": "76% positive · 6.1K reviews · 80% off",
-      "genres": [
-        "Action"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:682990",
       "title": "Drug Dealer Simulator",
       "salePrice": 1.99,
@@ -5853,6 +6366,18 @@
         "Indie",
         "Simulation"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1286320",
+      "title": "Exoprimal",
+      "salePrice": 8.88,
+      "normalPrice": 59.99,
+      "storeName": "Gamesplanet",
+      "dealId": "wBrcc2gUc1%2BlWxvQ3wu7%2FWSatdAp2TP2pCfrITJckKQ%3D",
+      "dealScore": 80,
+      "recommendation": "77% positive · 1.8K reviews · 85% off",
+      "genres": [],
       "free": false
     },
     {
@@ -5909,6 +6434,20 @@
         "Action",
         "Racing",
         "Sports"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1449280",
+      "title": "Ghostbusters: The Video Game Remastered",
+      "salePrice": 5,
+      "normalPrice": 24.99,
+      "storeName": "AllYouPlay",
+      "dealId": "XO857aIggbYWlbSD9mdaJkLXA3jmIqVURw%2FxPRkQZz0%3D",
+      "dealScore": 80,
+      "recommendation": "90% positive · 1.5K reviews · 80% off",
+      "genres": [
+        "Action"
       ],
       "free": false
     },
@@ -6065,21 +6604,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:994140",
-      "title": "Lightmatter",
-      "salePrice": 3,
-      "normalPrice": 19.99,
-      "storeName": "GamersGate",
-      "dealId": "5HhCnx6Ssn5FSBKQNthJspY%2F%2BysWL1PYP6qNbJHQ098%3D",
-      "dealScore": 80,
-      "recommendation": "94% positive · 701 reviews · 85% off",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:2172900",
       "title": "Little Friends: Puppy Island",
       "salePrice": 4,
@@ -6230,21 +6754,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:222480",
-      "title": "Resident Evil: Revelations",
-      "salePrice": 4.99,
-      "normalPrice": 19.99,
-      "storeName": "Steam",
-      "dealId": "aJNIfwEa%2BrKl1%2FMYVpxD%2FOPQweGAoiuM9jxqTnncAjo%3D",
-      "dealScore": 80,
-      "recommendation": "77% positive · 4.5K reviews · 75% off",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:1069690",
       "title": "Rogue Lords",
       "salePrice": 2.49,
@@ -6277,6 +6786,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:1509510",
+      "title": "Settlement Survival",
+      "salePrice": 4.51,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "HgFVNcTlb6wEqYhfMAQXQnIHAfv1gCo9motoSr6UE88%3D",
+      "dealScore": 80,
+      "recommendation": "84% positive · 3.1K reviews · 77% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:585450",
       "title": "Shadows: Awakening",
       "salePrice": 3,
@@ -6304,6 +6825,18 @@
         "Action",
         "Adventure"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1286580",
+      "title": "Ship of Fools",
+      "salePrice": 4.94,
+      "normalPrice": 21.99,
+      "storeName": "Gamesplanet",
+      "dealId": "SVWDhoYLqgGf5mPfkdSRmnsRrtM3TwgOUlyVzBjgcf4%3D",
+      "dealScore": 80,
+      "recommendation": "87% positive · 2.3K reviews · 78% off",
+      "genres": [],
       "free": false
     },
     {
@@ -6379,6 +6912,21 @@
         "Casual",
         "Indie",
         "Strategy"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:235210",
+      "title": "STRIDER",
+      "salePrice": 4.28,
+      "normalPrice": 14.99,
+      "storeName": "Gamesplanet",
+      "dealId": "qc%2BfEzItkpHlSOtnZqb0M5OjaC43a1g%2BxueUlQg%2F9Mc%3D",
+      "dealScore": 80,
+      "recommendation": "83% positive · 1.4K reviews · 71% off",
+      "genres": [
+        "Action",
+        "Adventure"
       ],
       "free": false
     },
@@ -6483,17 +7031,15 @@
       "free": false
     },
     {
-      "gameKey": "steam:1343240",
-      "title": "Thymesia",
-      "salePrice": 7.99,
-      "normalPrice": 31.99,
-      "storeName": "Steam",
-      "dealId": "KK%2B5oA3HKO5EbQxwxLN2ZL13ZQbltErSjntoIiGdDwY%3D",
+      "gameKey": "steam:897450",
+      "title": "The Survivalists",
+      "salePrice": 4.51,
+      "normalPrice": 24.99,
+      "storeName": "Gamesplanet",
+      "dealId": "6WMQoyB3q3owilEC4DyajqjxVymhHhakdJFEbYVCCz4%3D",
       "dealScore": 80,
-      "recommendation": "81% positive · 3.7K reviews · 75% off",
-      "genres": [
-        "Action"
-      ],
+      "recommendation": "75% positive · 3K reviews · 82% off",
+      "genres": [],
       "free": false
     },
     {
@@ -6607,14 +7153,14 @@
       "free": false
     },
     {
-      "gameKey": "steam:70600",
-      "title": "Worms Ultimate Mayhem",
-      "salePrice": 2.99,
-      "normalPrice": 14.99,
-      "storeName": "Steam",
-      "dealId": "A7dKYx9o3AXtA%2FRXfgPeBLPnq1gteceeUhIiA4sLEMo%3D",
+      "gameKey": "steam:233840",
+      "title": "Worms Clan Wars",
+      "salePrice": 4.51,
+      "normalPrice": 24.99,
+      "storeName": "Gamesplanet",
+      "dealId": "jS0jD1j80m%2FYnDgV4qpBhnuoKyqJQqSMMd7xNseZS28%3D",
       "dealScore": 80,
-      "recommendation": "87% positive · 1.7K reviews · 80% off",
+      "recommendation": "77% positive · 1.7K reviews · 82% off",
       "genres": [
         "Strategy"
       ],
@@ -6645,22 +7191,6 @@
       "dealScore": 80,
       "recommendation": "95% positive · 425 reviews · 77% off",
       "genres": [],
-      "free": false
-    },
-    {
-      "gameKey": "steam:308420",
-      "title": "Ziggurat",
-      "salePrice": 2.24,
-      "normalPrice": 14.99,
-      "storeName": "Steam",
-      "dealId": "KS3tw1mpPMsd9N5qbEpi7G%2F3NbeBX%2Bx9cR%2BeXgEezs4%3D",
-      "dealScore": 80,
-      "recommendation": "86% positive · 2K reviews · 85% off",
-      "genres": [
-        "Action",
-        "Indie",
-        "RPG"
-      ],
       "free": false
     },
     {
@@ -6742,6 +7272,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:984800",
+      "title": "Automachef",
+      "salePrice": 2.07,
+      "normalPrice": 14.99,
+      "storeName": "Gamesplanet",
+      "dealId": "PX4vMLfqOELIG%2BnEcmUkgE9FkqopJJlANHlzZ506MuI%3D",
+      "dealScore": 79,
+      "recommendation": "75% positive · 529 reviews · 86% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:675260",
       "title": "Batman: The Enemy Within - The Telltale Series",
       "salePrice": 5.99,
@@ -6767,6 +7309,23 @@
       "genres": [
         "Action",
         "Strategy"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1136370",
+      "title": "Bear and Breakfast",
+      "salePrice": 6.99,
+      "normalPrice": 19.99,
+      "storeName": "GOG",
+      "dealId": "aKHyu30ku6JOwa4ysjiU7WVUhMJq9YR1l5n9CVgq06I%3D",
+      "dealScore": 79,
+      "recommendation": "89% positive · 3.4K reviews · 65% off",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "RPG",
+        "Simulation"
       ],
       "free": false
     },
@@ -6975,7 +7534,7 @@
       "storeName": "Steam",
       "dealId": "zTEmHD42MO2qAZAC6JDQUNYtcfHbDCfGwpurBQWpDQ0%3D",
       "dealScore": 79,
-      "recommendation": "83% positive · 497 reviews · 75% off",
+      "recommendation": "83% positive · 498 reviews · 75% off",
       "genres": [
         "Action",
         "Racing",
@@ -6995,6 +7554,22 @@
       "genres": [
         "Action",
         "Indie"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:229480",
+      "title": "Dungeons and Dragons: Chronicles of Mystara",
+      "salePrice": 4.69,
+      "normalPrice": 14.99,
+      "storeName": "Gamesplanet",
+      "dealId": "Fl0We92YMyBJ2hB98dEOpjNDn89NgnYLOpSJ5aqY24w%3D",
+      "dealScore": 79,
+      "recommendation": "80% positive · 1.6K reviews · 69% off",
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
       ],
       "free": false
     },
@@ -7186,6 +7761,23 @@
       "free": false
     },
     {
+      "gameKey": "steam:841190",
+      "title": "Honey, I Joined a Cult",
+      "salePrice": 4.94,
+      "normalPrice": 21.99,
+      "storeName": "Gamesplanet",
+      "dealId": "VUFJ%2B4hQMgVayg%2BgD%2BlHO3wg7Bg%2FEzVLz5gzI6E60LI%3D",
+      "dealScore": 79,
+      "recommendation": "73% positive · 1.4K reviews · 78% off",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:2051120",
       "title": "HOT WHEELS UNLEASHED 2 - Turbocharged",
       "salePrice": 5.99,
@@ -7211,7 +7803,7 @@
       "storeName": "Steam",
       "dealId": "KnP%2FH6IAg5TiWTAQjM3kXR%2Bfg%2BBtXusZN28zyd%2Fo3hI%3D",
       "dealScore": 79,
-      "recommendation": "70% positive · 985 reviews · 95% off",
+      "recommendation": "70% positive · 987 reviews · 95% off",
       "genres": [
         "Action",
         "Adventure",
@@ -7371,6 +7963,21 @@
       "free": false
     },
     {
+      "gameKey": "steam:6510",
+      "title": "Lost Planet: Extreme Condition",
+      "salePrice": 3.3,
+      "normalPrice": 14.99,
+      "storeName": "Gamesplanet",
+      "dealId": "7XyI6ara%2FTkqHaLWWKLjsa63K13kkBpR4QJJ4p2M2%2BM%3D",
+      "dealScore": 79,
+      "recommendation": "80% positive · 1.9K reviews · 78% off",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:826940",
       "title": "Maid of Sker",
       "salePrice": 4.74,
@@ -7387,6 +7994,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:1078920",
+      "title": "Main Assembly",
+      "salePrice": 3.63,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "O%2FJAPEDsSwyuFdjiFmUb0CfC2QHo4f3RygLbSzO45tE%3D",
+      "dealScore": 79,
+      "recommendation": "83% positive · 1K reviews · 82% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:1817070",
       "title": "Marvels Spider-Man Remastered",
       "salePrice": 29.99,
@@ -7395,6 +8014,18 @@
       "dealId": "SuGO4Rk7otRc1rFCMI5GX9ygvqMKWTTdwW0FCfDzWGY%3D",
       "dealScore": 79,
       "recommendation": "96% positive · 58.7K reviews · 50% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2183650",
+      "title": "MEGA MAN X DiVE Offline",
+      "salePrice": 4.28,
+      "normalPrice": 29.99,
+      "storeName": "Gamesplanet",
+      "dealId": "5v1NUDtO%2BRwv1%2FGQ%2FtamRb3DUfrPfB4rmrJsyYWic9U%3D",
+      "dealScore": 79,
+      "recommendation": "80% positive · 1.8K reviews · 86% off",
       "genres": [],
       "free": false
     },
@@ -7411,15 +8042,32 @@
       "free": false
     },
     {
-      "gameKey": "steam:692569",
-      "title": "Monster Hunter Rise and Sunbreak",
-      "salePrice": 9.6,
-      "normalPrice": 59.99,
-      "storeName": "GamersGate",
-      "dealId": "L2ceXjO5hvKgdcolPlWYv%2BszUP0dUKrSaoe2PMzZYzE%3D",
+      "gameKey": "steam:1120457",
+      "title": "Monster Hunter Stories 2: Wings of Ruin Deluxe Edition",
+      "salePrice": 13.75,
+      "normalPrice": 49.99,
+      "storeName": "Gamesplanet",
+      "dealId": "C2WLyHycCAHFwQPHUMLy7vnvalznslSHQxQ%2FC3KDK5I%3D",
       "dealScore": 79,
-      "recommendation": "83% positive · 86.9K reviews · 84% off",
+      "recommendation": "82% positive · 12K reviews · 72% off",
       "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1641700",
+      "title": "Moving Out 2",
+      "salePrice": 6.65,
+      "normalPrice": 29.99,
+      "storeName": "Gamesplanet",
+      "dealId": "Y3cqV3DKVh24Fwluf2pcesulYgUI87R%2BQIbB8Y%2Ftajw%3D",
+      "dealScore": 79,
+      "recommendation": "72% positive · 481 reviews · 78% off",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
       "free": false
     },
     {
@@ -7551,18 +8199,15 @@
       "free": false
     },
     {
-      "gameKey": "steam:418370",
-      "title": "Resident Evil 7 Biohazard",
-      "salePrice": 8,
+      "gameKey": "title:resident evil 0 biohazard 0 hd remaster",
+      "title": "Resident Evil 0 / biohazard 0 HD REMASTER",
+      "salePrice": 4.73,
       "normalPrice": 19.99,
-      "storeName": "GamersGate",
-      "dealId": "7E31tgYGmlNy6Dhm140KlNsi7auXr47D%2Fnl3VsueUpI%3D",
+      "storeName": "Gamesplanet",
+      "dealId": "CStnYdNwPkqTGF19roPzQF2p43W0zrzFlZerAbed36I%3D",
       "dealScore": 79,
-      "recommendation": "94% positive · 34.4K reviews · 60% off",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
+      "recommendation": "86% positive · 2.8K reviews · 76% off",
+      "genres": [],
       "free": false
     },
     {
@@ -7774,6 +8419,18 @@
         "RPG",
         "Simulation"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1969440",
+      "title": "Sunday Gold",
+      "salePrice": 3.99,
+      "normalPrice": 21.99,
+      "storeName": "Gamesplanet",
+      "dealId": "ygb8zpWlJTsxHSooW%2B4knVcopeFMNwx0G4RwW8dXk7I%3D",
+      "dealScore": 79,
+      "recommendation": "77% positive · 695 reviews · 82% off",
+      "genres": [],
       "free": false
     },
     {
@@ -8033,6 +8690,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:22610",
+      "title": "Alien Breed: Impact",
+      "salePrice": 1.84,
+      "normalPrice": 9.99,
+      "storeName": "Gamesplanet",
+      "dealId": "%2Fz5woiBgyblUnirP%2F4%2BJS9zMR929GtzVfgh8x%2B6wJ8g%3D",
+      "dealScore": 78,
+      "recommendation": "79% positive · 1.1K reviews · 82% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:934780",
       "title": "American Fugitive",
       "salePrice": 3.99,
@@ -8121,6 +8790,23 @@
       "free": false
     },
     {
+      "gameKey": "steam:1408610",
+      "title": "Call of the Wild: The Angler",
+      "salePrice": 5.99,
+      "normalPrice": 29.99,
+      "storeName": "Steam",
+      "dealId": "rEaZelo%2BxsF%2BWvD%2FHlbi%2BiibXl6qXk4xCuGOYhfSUgs%3D",
+      "dealScore": 78,
+      "recommendation": "71% positive · 3.2K reviews · 80% off",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Simulation",
+        "Sports"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:2085370",
       "title": "Classified: France 44",
       "salePrice": 6.99,
@@ -8128,7 +8814,7 @@
       "storeName": "Steam",
       "dealId": "jg7rS5Cyv9lZXOtyhHss%2Fon%2BgdVirB0rWSL7MKqbEO0%3D",
       "dealScore": 78,
-      "recommendation": "70% positive · 875 reviews · 80% off",
+      "recommendation": "70% positive · 876 reviews · 80% off",
       "genres": [
         "RPG",
         "Strategy"
@@ -8692,37 +9378,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:2100160",
-      "title": "MotoGP23",
-      "salePrice": 5.99,
-      "normalPrice": 29.99,
-      "storeName": "Steam",
-      "dealId": "JVPr%2BblakYQoAo2ecOMqABYF1NcS1HBLlim0kQ7iKyY%3D",
-      "dealScore": 78,
-      "recommendation": "79% positive · 757 reviews · 80% off",
-      "genres": [
-        "Racing",
-        "Simulation",
-        "Sports"
-      ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:760060",
-      "title": "Mutant Year Zero: Road to Eden",
-      "salePrice": 8.39,
-      "normalPrice": 34.99,
-      "storeName": "Fanatical",
-      "dealId": "A20XZBAQg7rt5YQblJDq6FEAZbCVZt7MQFSEglJxrjo%3D",
-      "dealScore": 78,
-      "recommendation": "88% positive · 6.5K reviews · 76% off",
-      "genres": [
-        "RPG",
-        "Strategy"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:651500",
       "title": "My Memory of Us",
       "salePrice": 2.96,
@@ -8765,6 +9420,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:761600",
+      "title": "Onimusha: Warlords",
+      "salePrice": 7.44,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "DBCRgBMFCU6IrQX1nMDDehA7XDxZ513D3E%2FEmSV5RbM%3D",
+      "dealScore": 78,
+      "recommendation": "94% positive · 1.5K reviews · 63% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:1608640",
       "title": "OTXO",
       "salePrice": 6,
@@ -8802,6 +9469,33 @@
       "genres": [
         "Simulation",
         "Strategy"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:485030",
+      "title": "PLANET ALPHA",
+      "salePrice": 1.84,
+      "normalPrice": 9.99,
+      "storeName": "Gamesplanet",
+      "dealId": "dM0OgzdJ1e4OTKtt026iKY837IOEbzppYuSCvSK01EI%3D",
+      "dealScore": 78,
+      "recommendation": "75% positive · 635 reviews · 82% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:3357650",
+      "title": "PRAGMATA",
+      "salePrice": 35.93,
+      "normalPrice": 59.99,
+      "storeName": "Gamesplanet",
+      "dealId": "5%2B8Asm2BIFc4ks489xRHBZUEvlXBMSfBsTG0sIWjIFw%3D",
+      "dealScore": 78,
+      "recommendation": "97% positive · 17.9K reviews · 40% off",
+      "genres": [
+        "Action",
+        "Adventure"
       ],
       "free": false
     },
@@ -8869,7 +9563,7 @@
       "storeName": "GOG",
       "dealId": "biiuPG77kpSbCBsl2wqEoe04BPv6iERm%2FeDTfgo4fLg%3D",
       "dealScore": 78,
-      "recommendation": "75% positive · 8.6K reviews · 85% off",
+      "recommendation": "75% positive · 8.7K reviews · 85% off",
       "genres": [
         "Action"
       ],
@@ -9263,20 +9957,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:233840",
-      "title": "Worms Clan Wars",
-      "salePrice": 4.99,
-      "normalPrice": 24.99,
-      "storeName": "Steam",
-      "dealId": "GXj8QXN4OZf8OD6cVeL76nCqcHm%2FRiyn5NDjUEt3kPA%3D",
-      "dealScore": 78,
-      "recommendation": "77% positive · 1.7K reviews · 80% off",
-      "genres": [
-        "Strategy"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:739080",
       "title": "9 Monkeys of Shaolin",
       "salePrice": 5,
@@ -9369,6 +10049,18 @@
       "genres": [
         "Sports"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:484900",
+      "title": "Aven Colony",
+      "salePrice": 5.36,
+      "normalPrice": 29.99,
+      "storeName": "Gamesplanet",
+      "dealId": "zkj1vmw4elTN%2B0eD2DBPeH9%2Btrk7D98PdfmnE7LqoRI%3D",
+      "dealScore": 77,
+      "recommendation": "72% positive · 1.2K reviews · 82% off",
+      "genres": [],
       "free": false
     },
     {
@@ -9527,6 +10219,33 @@
       "free": false
     },
     {
+      "gameKey": "steam:45770",
+      "title": "Dead Rising 2: Off the Record",
+      "salePrice": 4.73,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "BRKIeZtcOtoX3FLkIT3vmwkXNbW2BPz4b5I63Mbxoi4%3D",
+      "dealScore": 77,
+      "recommendation": "76% positive · 1.8K reviews · 76% off",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2527390",
+      "title": "Dead Rising Deluxe Remaster",
+      "salePrice": 18.26,
+      "normalPrice": 49.99,
+      "storeName": "Gamesplanet",
+      "dealId": "PCJn37GReeBYrjyUqAPSMG9i2tjc%2FSWNZQm42Kpy3x0%3D",
+      "dealScore": 77,
+      "recommendation": "82% positive · 2.4K reviews · 63% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:1266700",
       "title": "Destroy All Humans! 2 - Reprobed",
       "salePrice": 10,
@@ -9635,20 +10354,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:1449280",
-      "title": "Ghostbusters: The Video Game Remastered",
-      "salePrice": 5,
-      "normalPrice": 24.99,
-      "storeName": "GamersGate",
-      "dealId": "Vc1tQIRa5m4i85NSszaLpNd9%2Baoro9Iw1VqMZLY9k3A%3D",
-      "dealScore": 77,
-      "recommendation": "90% positive · 1.5K reviews · 80% off",
-      "genres": [
-        "Action"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:1345860",
       "title": "Grapple Dog",
       "salePrice": 3,
@@ -9690,23 +10395,6 @@
         "Adventure",
         "Indie",
         "Racing"
-      ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:841190",
-      "title": "Honey, I Joined a Cult",
-      "salePrice": 6.49,
-      "normalPrice": 25.99,
-      "storeName": "Steam",
-      "dealId": "8FGaFCCZU6sf8m1R8alunCxjvP9vFvX7BsQeFjmXjt8%3D",
-      "dealScore": 77,
-      "recommendation": "73% positive · 1.4K reviews · 75% off",
-      "genres": [
-        "Casual",
-        "Indie",
-        "Simulation",
-        "Strategy"
       ],
       "free": false
     },
@@ -9905,17 +10593,15 @@
       "free": false
     },
     {
-      "gameKey": "steam:2356560",
-      "title": "Monster Hunter Stories",
-      "salePrice": 9.9,
-      "normalPrice": 29.99,
-      "storeName": "GamersGate",
-      "dealId": "iLbHUgp5xMSg6irQquObm5G64qYdzUYIttBZceMZhdE%3D",
+      "gameKey": "steam:1620520",
+      "title": "Mondealy",
+      "salePrice": 4.19,
+      "normalPrice": 11.99,
+      "storeName": "Steam",
+      "dealId": "VRhiREZG1QgKKKSQPuOXSr8ym11kahdzGs0sjAVjnrM%3D",
       "dealScore": 77,
-      "recommendation": "90% positive · 1.7K reviews · 67% off",
-      "genres": [
-        "RPG"
-      ],
+      "recommendation": "93% positive · 576 reviews · 65% off",
+      "genres": [],
       "free": false
     },
     {
@@ -9985,7 +10671,7 @@
       "storeName": "DreamGame",
       "dealId": "473q97lqD%2FoxVSOrK3I2tt9J%2B68yBeVd%2F8AfavlClw8%3D",
       "dealScore": 77,
-      "recommendation": "94% positive · 31.4K reviews · 55% off",
+      "recommendation": "94% positive · 31.5K reviews · 55% off",
       "genres": [],
       "free": false
     },
@@ -10018,6 +10704,18 @@
         "Casual",
         "Indie"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:38720",
+      "title": "RUSH",
+      "salePrice": 2.99,
+      "normalPrice": 19.99,
+      "storeName": "Steam",
+      "dealId": "U28trTScqykKVU5T28SH666NwfPIyUB4LvW5B47Tde0%3D",
+      "dealScore": 77,
+      "recommendation": "81% positive · 227 reviews · 85% off",
+      "genres": [],
       "free": false
     },
     {
@@ -10062,6 +10760,18 @@
       "genres": [
         "Action"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:356040",
+      "title": "Sheltered",
+      "salePrice": 4.08,
+      "normalPrice": 14.99,
+      "storeName": "Gamesplanet",
+      "dealId": "eL8aSzs4OYJD1UWGM55K5JZbarnMLoPkUHiPCW9nfo4%3D",
+      "dealScore": 77,
+      "recommendation": "77% positive · 2.5K reviews · 73% off",
+      "genres": [],
       "free": false
     },
     {
@@ -10596,6 +11306,34 @@
       "free": false
     },
     {
+      "gameKey": "steam:22650",
+      "title": "Alien Breed 2: Assault",
+      "salePrice": 1.84,
+      "normalPrice": 9.99,
+      "storeName": "Gamesplanet",
+      "dealId": "rkFJghFW1s9jD%2BDStkpDoAFzszDteefrs6P0DMGLs00%3D",
+      "dealScore": 76,
+      "recommendation": "77% positive · 427 reviews · 82% off",
+      "genres": [
+        "Action"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:22670",
+      "title": "Alien Breed 3: Descent",
+      "salePrice": 1.84,
+      "normalPrice": 9.99,
+      "storeName": "Gamesplanet",
+      "dealId": "MPKV8QZ%2FuxwiWcIpND7IhgmSQgJiZf08FLrA2aCYk9c%3D",
+      "dealScore": 76,
+      "recommendation": "77% positive · 397 reviews · 82% off",
+      "genres": [
+        "Action"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:1310410",
       "title": "Alone in the Dark",
       "salePrice": 10,
@@ -10704,6 +11442,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:943370",
+      "title": "Bravery and Greed",
+      "salePrice": 3.63,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "KZpIeBT5iPHnNkDOYitqLHj56jhrMPB2oph0wUgjH4g%3D",
+      "dealScore": 76,
+      "recommendation": "78% positive · 648 reviews · 82% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:1417890",
       "title": "Catie in MeowmeowLand",
       "salePrice": 4.49,
@@ -10758,6 +11508,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:1312960",
+      "title": "Epic Chef",
+      "salePrice": 4.51,
+      "normalPrice": 24.99,
+      "storeName": "Gamesplanet",
+      "dealId": "CL3krUpaF%2FgmrG9GO6VFvAhTD2rRs7%2FZJJmQ0n3Bhms%3D",
+      "dealScore": 76,
+      "recommendation": "78% positive · 489 reviews · 82% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:63900",
       "title": "Fantasy Wars",
       "salePrice": 1,
@@ -10798,6 +11560,32 @@
       "free": false
     },
     {
+      "gameKey": "steam:712190",
+      "title": "Genesis Alpha One Deluxe Edition",
+      "salePrice": 2.74,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "wxrNa6GkEIz3oNsW5BhuZJUDC64M7YeCFIF6OB4aa7U%3D",
+      "dealScore": 76,
+      "recommendation": "73% positive · 1.6K reviews · 86% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1375400",
+      "title": "Ghosts n Goblins Resurrection",
+      "salePrice": 9.15,
+      "normalPrice": 29.99,
+      "storeName": "Gamesplanet",
+      "dealId": "IdF%2BZfbDAD3UAqP1P3k36Bdts%2FYNnMa8wyN%2B2um91Ac%3D",
+      "dealScore": 76,
+      "recommendation": "74% positive · 1.3K reviews · 69% off",
+      "genres": [
+        "Action"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:39510",
       "title": "Gothic II: Gold Edition",
       "salePrice": 5,
@@ -10830,22 +11618,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:1311070",
-      "title": "Greak: Memories of Azur",
-      "salePrice": 3.99,
-      "normalPrice": 19.99,
-      "storeName": "GOG",
-      "dealId": "T5%2FAiuvIZMbBbgIKuj43RRJA20W0%2B6rkbrMmfRQSwkM%3D",
-      "dealScore": 76,
-      "recommendation": "80% positive · 1K reviews · 80% off",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:492180",
       "title": "Haimrik",
       "salePrice": 1,
@@ -10859,6 +11631,18 @@
         "Adventure",
         "Indie"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:619820",
+      "title": "Heroes of Hammerwatch II",
+      "salePrice": 7.08,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "BOpnwIdFwpYNBvKEPZfE2NtsXFq4d%2BnPoLmrs%2BDiu5k%3D",
+      "dealScore": 76,
+      "recommendation": "83% positive · 4.3K reviews · 65% off",
+      "genres": [],
       "free": false
     },
     {
@@ -11489,22 +12273,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:319050",
-      "title": "Chaos Reborn",
-      "salePrice": 2.5,
-      "normalPrice": 9.99,
-      "storeName": "GamersGate",
-      "dealId": "xZumtJHqygosT2Sdtfc4uL38%2FeATPSCoBwv58K3nrD4%3D",
-      "dealScore": 75,
-      "recommendation": "74% positive · 820 reviews · 75% off",
-      "genres": [
-        "Indie",
-        "RPG",
-        "Strategy"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:1100260",
       "title": "Circle Empires Rivals",
       "salePrice": 4.79,
@@ -11713,6 +12481,18 @@
         "Indie",
         "Racing"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:260330",
+      "title": "Flockers",
+      "salePrice": 1.84,
+      "normalPrice": 9.99,
+      "storeName": "Gamesplanet",
+      "dealId": "NLinHoNOPRPzbcH3Uzg6wKEUJxvPFXrl5PSrVDtlaOQ%3D",
+      "dealScore": 75,
+      "recommendation": "76% positive · 159 reviews · 82% off",
+      "genres": [],
       "free": false
     },
     {
@@ -11929,20 +12709,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:2634890",
-      "title": "MARVEL vs. CAPCOM Fighting Collection: Arcade Classics",
-      "salePrice": 20,
-      "normalPrice": 49.99,
-      "storeName": "GamersGate",
-      "dealId": "XSoKcGMaA3JxJKEsmuOmpBl9OfLIyH%2BxuBj%2B715CXZA%3D",
-      "dealScore": 75,
-      "recommendation": "93% positive · 1.7K reviews · 60% off",
-      "genres": [
-        "Action"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:1649010",
       "title": "Miasma Chronicles",
       "salePrice": 10.5,
@@ -11983,6 +12749,21 @@
       "free": false
     },
     {
+      "gameKey": "steam:2852190",
+      "title": "MONSTER HUNTER STORIES 3: TWISTED REFLECTION",
+      "salePrice": 34.94,
+      "normalPrice": 69.99,
+      "storeName": "Gamesplanet",
+      "dealId": "EWU7MqzPGnX0KEETap%2F1%2FLVKcnybWKi7LnWoOfh5KdY%3D",
+      "dealScore": 75,
+      "recommendation": "81% positive · 2.7K reviews · 50% off",
+      "genres": [
+        "Adventure",
+        "RPG"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:281750",
       "title": "Munin",
       "salePrice": 0.8,
@@ -12011,6 +12792,18 @@
         "Racing",
         "Sports"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:3046600",
+      "title": "Onimusha 2: Samurais Destiny",
+      "salePrice": 9.15,
+      "normalPrice": 29.99,
+      "storeName": "Gamesplanet",
+      "dealId": "%2BX5zsRswcy5hwk%2F%2BWJzDp6N47my0bIbKZCknSlkldcQ%3D",
+      "dealScore": 75,
+      "recommendation": "85% positive · 709 reviews · 69% off",
+      "genres": [],
       "free": false
     },
     {
@@ -12210,21 +13003,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:235210",
-      "title": "STRIDER",
-      "salePrice": 4.5,
-      "normalPrice": 14.99,
-      "storeName": "GamersGate",
-      "dealId": "aYLLJHSvw2Gb%2Byhu1MjrllbA9j4mYF%2F56hWwVOl1dos%3D",
-      "dealScore": 75,
-      "recommendation": "83% positive · 1.4K reviews · 70% off",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "title:tales of monkey island pack",
       "title": "Tales of Monkey Island Complete Pack",
       "salePrice": 4.49,
@@ -12261,6 +13039,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:1898",
+      "title": "The Bionic Commando Pack",
+      "salePrice": 3.37,
+      "normalPrice": 15.99,
+      "storeName": "Gamesplanet",
+      "dealId": "OdC1KYBEcKt49VTsSzou4TqTuOL4y9mdORG9JwVTrj0%3D",
+      "dealScore": 75,
+      "recommendation": "73% positive · 2.2K reviews · 79% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:1708010",
       "title": "The Expanse - A Telltale Series",
       "salePrice": 7.99,
@@ -12272,20 +13062,6 @@
       "genres": [
         "Adventure",
         "RPG"
-      ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:1158850",
-      "title": "The Great Ace Attorney Chronicles",
-      "salePrice": 16,
-      "normalPrice": 39.99,
-      "storeName": "GamersGate",
-      "dealId": "bKPf%2FY9xSxF3K9Q%2B%2Be7rxnwHJKaH7euDkJ3Fmlfg3js%3D",
-      "dealScore": 75,
-      "recommendation": "93% positive · 3.4K reviews · 60% off",
-      "genres": [
-        "Adventure"
       ],
       "free": false
     },
@@ -12395,34 +13171,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:22650",
-      "title": "Alien Breed 2: Assault",
-      "salePrice": 1.99,
-      "normalPrice": 9.99,
-      "storeName": "GOG",
-      "dealId": "00c%2BUcWKHAHjh4N6oXTCcY2KRo3pOtujk9zbiRUino4%3D",
-      "dealScore": 74,
-      "recommendation": "77% positive · 427 reviews · 80% off",
-      "genres": [
-        "Action"
-      ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:22670",
-      "title": "Alien Breed 3: Descent",
-      "salePrice": 1.99,
-      "normalPrice": 9.99,
-      "storeName": "Steam",
-      "dealId": "tGSBugvNKXt2p8oqgzks5BrNv%2BklHB98Lbp4pqwDqi0%3D",
-      "dealScore": 74,
-      "recommendation": "77% positive · 397 reviews · 80% off",
-      "genres": [
-        "Action"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:2320910",
       "title": "AMID EVIL VR",
       "salePrice": 4.99,
@@ -12435,6 +13183,18 @@
         "Action",
         "Indie"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2187220",
+      "title": "Apollo Justice: Ace Attorney Trilogy",
+      "salePrice": 22.77,
+      "normalPrice": 49.99,
+      "storeName": "Gamesplanet",
+      "dealId": "YFNUkq2gv740vMylWJFkfwMS8MpDY41e0oh7TTZjezc%3D",
+      "dealScore": 74,
+      "recommendation": "96% positive · 1K reviews · 54% off",
+      "genres": [],
       "free": false
     },
     {
@@ -12451,6 +13211,23 @@
         "Adventure",
         "Indie",
         "RPG"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:602960",
+      "title": "Barotrauma",
+      "salePrice": 17.5,
+      "normalPrice": 34.99,
+      "storeName": "GamersGate",
+      "dealId": "Y7wYuP7KtNaf2y6ycCOmLFgfOsCjldFHvONl5lmntcs%3D",
+      "dealScore": 74,
+      "recommendation": "95% positive · 29.4K reviews · 50% off",
+      "genres": [
+        "Action",
+        "Indie",
+        "Simulation",
+        "Strategy"
       ],
       "free": false
     },
@@ -12774,6 +13551,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:1782460",
+      "title": "Hell Clock",
+      "salePrice": 9.99,
+      "normalPrice": 19.99,
+      "storeName": "Steam",
+      "dealId": "UNLKGpiEOjtFhQGaOlWFoBOTjy4I37e%2BEweObkhYR3k%3D",
+      "dealScore": 74,
+      "recommendation": "84% positive · 1.9K reviews · 50% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:488770",
       "title": "Her Majesty's SPIFFING",
       "salePrice": 2.39,
@@ -12932,6 +13721,22 @@
       "free": false
     },
     {
+      "gameKey": "steam:3500390",
+      "title": "Mega Man Star Force Legacy Collection",
+      "salePrice": 21.86,
+      "normalPrice": 39.99,
+      "storeName": "Gamesplanet",
+      "dealId": "f7ohn5uF%2FOS6fpzB3gDujuJw31YGNpiylywens3ACro%3D",
+      "dealScore": 74,
+      "recommendation": "96% positive · 746 reviews · 45% off",
+      "genres": [
+        "Action",
+        "RPG",
+        "Strategy"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:204860",
       "title": "Men of War: Condemned Heroes",
       "salePrice": 0.8,
@@ -12955,6 +13760,32 @@
       "dealId": "wQ9RlI%2FjTN3xxrSSCo4GZehjVR8Flk%2BO8ARNSIDUM9E%3D",
       "dealScore": 74,
       "recommendation": "92% positive · 35.1K reviews · 30% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1012840",
+      "title": "Moons of Madness",
+      "salePrice": 6.31,
+      "normalPrice": 24.99,
+      "storeName": "Gamesplanet",
+      "dealId": "lYjcLV%2B1iXS52oDjU0JN4InxRTlrWv5kdNrVIG89vX0%3D",
+      "dealScore": 74,
+      "recommendation": "77% positive · 1.2K reviews · 75% off",
+      "genres": [
+        "Adventure"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1600780",
+      "title": "MY LITTLE PONY: A Maretime Bay Adventure",
+      "salePrice": 11.99,
+      "normalPrice": 39.99,
+      "storeName": "Steam",
+      "dealId": "f05J1xqBSAFYGektHBsEqL0eggD9e4fiwqym5ygUAMY%3D",
+      "dealScore": 74,
+      "recommendation": "80% positive · 661 reviews · 70% off",
       "genres": [],
       "free": false
     },
@@ -13036,18 +13867,6 @@
       "dealId": "odqSCmd1TWQQvyj1K3dq0Lv5PrKG1GMdAKpUwD%2Fz%2FpQ%3D",
       "dealScore": 74,
       "recommendation": "77% positive · 153.4K reviews · 50% off",
-      "genres": [],
-      "free": false
-    },
-    {
-      "gameKey": "title:resident evil 0 biohazard 0 hd remaster",
-      "title": "Resident Evil 0 / biohazard 0 HD REMASTER",
-      "salePrice": 5,
-      "normalPrice": 19.99,
-      "storeName": "GamersGate",
-      "dealId": "8Gi1COanqW8U1awOxXuUuStPBKwCyH3esRKG6UJmgDA%3D",
-      "dealScore": 74,
-      "recommendation": "86% positive · 2.8K reviews · 75% off",
       "genres": [],
       "free": false
     },
@@ -13154,21 +13973,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:1364780",
-      "title": "Street Fighter 6",
-      "salePrice": 20,
-      "normalPrice": 39.99,
-      "storeName": "GamersGate",
-      "dealId": "BTqx98lePLQ62ZeaVzHjrMen6o0j2OLamVKzcmMvFJ8%3D",
-      "dealScore": 74,
-      "recommendation": "83% positive · 21.4K reviews · 50% off",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:1035560",
       "title": "Struggling",
       "salePrice": 5.25,
@@ -13258,7 +14062,7 @@
       "storeName": "GamersGate",
       "dealId": "ooxggv3r%2FeGW0nSBEYZO%2FIWiTJrvUpBJnUBSMXuTrsQ%3D",
       "dealScore": 74,
-      "recommendation": "89% positive · 869 reviews · 60% off",
+      "recommendation": "90% positive · 870 reviews · 60% off",
       "genres": [
         "Action",
         "Adventure",
@@ -13503,7 +14307,7 @@
       "storeName": "IndieGala",
       "dealId": "Vf04fPX3JbC%2FnkRvTlHlWhJbN2zLn29YZzBEmp2mQXQ%3D",
       "dealScore": 73,
-      "recommendation": "77% positive · 410 reviews · 80% off",
+      "recommendation": "77% positive · 409 reviews · 80% off",
       "genres": [
         "Strategy"
       ],
@@ -13630,22 +14434,6 @@
       "dealScore": 73,
       "recommendation": "80% positive · 672 reviews · 90% off",
       "genres": [],
-      "free": false
-    },
-    {
-      "gameKey": "steam:229480",
-      "title": "Dungeons and Dragons: Chronicles of Mystara",
-      "salePrice": 4.95,
-      "normalPrice": 14.99,
-      "storeName": "GamersGate",
-      "dealId": "uG7swjFOK42%2BSm1wHwt2Oqx3pyMQmpPEq8szM2wOZvw%3D",
-      "dealScore": 73,
-      "recommendation": "80% positive · 1.6K reviews · 67% off",
-      "genres": [
-        "Action",
-        "Adventure",
-        "RPG"
-      ],
       "free": false
     },
     {
@@ -13779,6 +14567,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:1101120",
+      "title": "Gunsmith Simulator",
+      "salePrice": 11.6,
+      "normalPrice": 28.98,
+      "storeName": "Steam",
+      "dealId": "5SIgWfrdYcwpn6yHfIcA1Vmd%2BOXKRqEDJB%2F7Nh9Bg5I%3D",
+      "dealScore": 73,
+      "recommendation": "85% positive · 1.7K reviews · 60% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:2368930",
       "title": "ISLANDERS: New Shores",
       "salePrice": 5.49,
@@ -13809,21 +14609,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:6510",
-      "title": "Lost Planet: Extreme Condition",
-      "salePrice": 3.45,
-      "normalPrice": 14.99,
-      "storeName": "GamersGate",
-      "dealId": "O7F9odCvO2Z46uFsmEcpBs%2FwD8WPbQ2KZyPcaembKls%3D",
-      "dealScore": 73,
-      "recommendation": "80% positive · 1.9K reviews · 77% off",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:1306630",
       "title": "Lost Ruins",
       "salePrice": 7,
@@ -13843,7 +14628,7 @@
       "storeName": "GameBillet",
       "dealId": "27xdUr%2Fjb3pJTmY5e64tNH7v7u84pGrUJxiwOBhc64w%3D",
       "dealScore": 73,
-      "recommendation": "93% positive · 21.7K reviews · 42% off",
+      "recommendation": "93% positive · 21.8K reviews · 42% off",
       "genres": [],
       "free": false
     },
@@ -13928,6 +14713,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:3668370",
+      "title": "Night Swarm",
+      "salePrice": 3.99,
+      "normalPrice": 9.99,
+      "storeName": "Steam",
+      "dealId": "e9JtTqqSjMiPMPSeAyTpNtuHbugSlWlSBZmTrjuGdqA%3D",
+      "dealScore": 73,
+      "recommendation": "78% positive · 1.2K reviews · 60% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:314660",
       "title": "Oddworld: New 'n' Tasty",
       "salePrice": 4.99,
@@ -13982,6 +14779,18 @@
       "dealId": "C%2BOXL43kVkY52EFkzAuarGHWesrvBKyX2xGsbrgXZYk%3D",
       "dealScore": 73,
       "recommendation": "77% positive · 420 reviews · 80% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1799840",
+      "title": "Queens Domain",
+      "salePrice": 15.99,
+      "normalPrice": 19.99,
+      "storeName": "Steam",
+      "dealId": "dTe3er85mHDY8ky88VKky%2B8ebT9y7RN1xF0SoMubHEw%3D",
+      "dealScore": 73,
+      "recommendation": "97% positive · 10.8K reviews · 20% off",
       "genres": [],
       "free": false
     },
@@ -14184,6 +14993,20 @@
       "free": false
     },
     {
+      "gameKey": "steam:402020",
+      "title": "The Park",
+      "salePrice": 3.36,
+      "normalPrice": 12.99,
+      "storeName": "Gamesplanet",
+      "dealId": "IHoGiz6h6%2FYp%2B8r5KoxgE%2F1fkG5BgiEtTiMRp3NaQ5k%3D",
+      "dealScore": 73,
+      "recommendation": "71% positive · 1.7K reviews · 74% off",
+      "genres": [
+        "Adventure"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:2238040",
       "title": "Tiny Terrys Turbo Trip",
       "salePrice": 9,
@@ -14232,6 +15055,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:2401970",
+      "title": "Ace Attorney Investigations Collection",
+      "salePrice": 21.86,
+      "normalPrice": 39.99,
+      "storeName": "Gamesplanet",
+      "dealId": "kYjvdm6Jr%2F3IagJ0cNdMxCfd9zZcXToHQQzjvAj56Wk%3D",
+      "dealScore": 72,
+      "recommendation": "98% positive · 1K reviews · 45% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:1983970",
       "title": "Affogato",
       "salePrice": 7.13,
@@ -14268,6 +15103,18 @@
         "Action",
         "Adventure"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:604780",
+      "title": "aMAZE",
+      "salePrice": 0.99,
+      "normalPrice": 4.99,
+      "storeName": "Steam",
+      "dealId": "Bwy4Tyy7ogx3JK86NkZ%2FswtwEkrUc5iUHtdvfJIlioQ%3D",
+      "dealScore": 72,
+      "recommendation": "82% positive · 696 reviews · 80% off",
+      "genres": [],
       "free": false
     },
     {
@@ -14321,7 +15168,7 @@
       "storeName": "IndieGala",
       "dealId": "asZAN64GyghqtgtvjSlLSYJoGCM2ORO45U2a7XmYSmE%3D",
       "dealScore": 72,
-      "recommendation": "88% positive · 588 reviews · 50% off",
+      "recommendation": "88% positive · 589 reviews · 50% off",
       "genres": [
         "Indie",
         "Simulation"
@@ -14378,18 +15225,15 @@
       "free": false
     },
     {
-      "gameKey": "steam:45770",
-      "title": "Dead Rising 2: Off the Record",
-      "salePrice": 5,
-      "normalPrice": 19.99,
-      "storeName": "GamersGate",
-      "dealId": "9C4ImEijgSrlKyogakLKfgxxYsdSN11G5OoGIs%2FMGuQ%3D",
+      "gameKey": "steam:2300160",
+      "title": "Death From Above: A Ukrainian Drone Warstory",
+      "salePrice": 2.39,
+      "normalPrice": 9.99,
+      "storeName": "Steam",
+      "dealId": "hwHeZwFgNWkIGVlIyp6pSnIBTnH6uNCGbhPv6rgI6DM%3D",
       "dealScore": 72,
-      "recommendation": "76% positive · 1.8K reviews · 75% off",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
+      "recommendation": "88% positive · 630 reviews · 76% off",
+      "genres": [],
       "free": false
     },
     {
@@ -14402,23 +15246,6 @@
       "dealScore": 72,
       "recommendation": "95% positive · 7.4K reviews · 34% off",
       "genres": [],
-      "free": false
-    },
-    {
-      "gameKey": "steam:1172710",
-      "title": "Dune: Awakening",
-      "salePrice": 22.49,
-      "normalPrice": 49.99,
-      "storeName": "Fanatical",
-      "dealId": "5zyhHlpxOsf8Bpld%2BipgzG1p6mVbrn%2BhU1%2B9v03HE%2Fk%3D",
-      "dealScore": 72,
-      "recommendation": "73% positive · 48.6K reviews · 55% off",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Massively Multiplayer",
-        "RPG"
-      ],
       "free": false
     },
     {
@@ -14489,18 +15316,6 @@
         "Action",
         "Indie"
       ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:2399420",
-      "title": "Le Mans Ultimate",
-      "salePrice": 17.35,
-      "normalPrice": 39.99,
-      "storeName": "GameBillet",
-      "dealId": "K8E3iQpwdM4sAhqDN%2BWOcAqwNC83Y%2F7ld5R4qiQZERY%3D",
-      "dealScore": 72,
-      "recommendation": "78% positive · 7.3K reviews · 57% off",
-      "genres": [],
       "free": false
     },
     {
@@ -14586,6 +15401,18 @@
         "Casual",
         "Indie"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1243830",
+      "title": "Overcooked! All You Can Eat",
+      "salePrice": 11.87,
+      "normalPrice": 39.99,
+      "storeName": "Gamesplanet",
+      "dealId": "L%2BAs%2B%2BUCISnnlaAI4phhq%2FHJ36%2FTgvlituTzom1KRx0%3D",
+      "dealScore": 72,
+      "recommendation": "70% positive · 1.7K reviews · 70% off",
+      "genres": [],
       "free": false
     },
     {
@@ -14812,6 +15639,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:2438680",
+      "title": "Airborne Empire",
+      "salePrice": 14.99,
+      "normalPrice": 29.99,
+      "storeName": "Steam",
+      "dealId": "hNwMUrj%2BsHcDcVFxzoNpsK7D9ugsYKD8xsT1rYS%2FAxQ%3D",
+      "dealScore": 71,
+      "recommendation": "86% positive · 929 reviews · 50% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:1339000",
       "title": "Aquarium Designer",
       "salePrice": 1.99,
@@ -14994,7 +15833,12 @@
       "dealId": "mKeQ%2FlC437sV86N8K2wv8mKTq2vXJ7208FJr56Ofj30%3D",
       "dealScore": 71,
       "recommendation": "93% positive · 596 reviews · 60% off",
-      "genres": [],
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
       "free": false
     },
     {
@@ -15005,7 +15849,7 @@
       "storeName": "Fanatical",
       "dealId": "LUt%2Fnjjcstyix9CCus0kKIWRABTRA%2BA20w2iYI9kHPo%3D",
       "dealScore": 71,
-      "recommendation": "99% positive · 23K reviews · 25% off",
+      "recommendation": "99% positive · 23.1K reviews · 25% off",
       "genres": [
         "Casual",
         "Simulation"
@@ -15023,6 +15867,21 @@
       "recommendation": "78% positive · 612 reviews · 75% off",
       "genres": [
         "RPG"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2821610",
+      "title": "Echoes of the End: Enhanced Edition",
+      "salePrice": 11.99,
+      "normalPrice": 39.99,
+      "storeName": "Fanatical",
+      "dealId": "rbRsNuQvlOnaDiU49R6GGH8QEcZs95MsS16kbX53rhU%3D",
+      "dealScore": 71,
+      "recommendation": "78% positive · 1.8K reviews · 70% off",
+      "genres": [
+        "Action",
+        "Adventure"
       ],
       "free": false
     },
@@ -15153,6 +16012,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:2317640",
+      "title": "JUMP KING QUEST",
+      "salePrice": 8.24,
+      "normalPrice": 14.99,
+      "storeName": "Steam",
+      "dealId": "uaagByilFIGUDEgypwendsaL%2FL0RKPy0ZxxEsJSz6Q8%3D",
+      "dealScore": 71,
+      "recommendation": "88% positive · 1.4K reviews · 45% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:554600",
       "title": "Learn Japanese To Survive! Katakana War",
       "salePrice": 1.04,
@@ -15191,6 +16062,30 @@
       "free": false
     },
     {
+      "gameKey": "steam:1610889",
+      "title": "Mega Man Cyber Wave Pack",
+      "salePrice": 32.69,
+      "normalPrice": 79.99,
+      "storeName": "Gamesplanet",
+      "dealId": "vjs04mGLg4V9ZVmHIRmX43KvwPtCkaPmpNB4XAa05M0%3D",
+      "dealScore": 71,
+      "recommendation": "90% positive · 2.6K reviews · 59% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:743890",
+      "title": "Mega Man X Legacy Collection",
+      "salePrice": 7.44,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "AFj0MLQCHcC7uSc%2FFYwEOfF%2BIUH8FknJ86%2Fye1AbOzY%3D",
+      "dealScore": 71,
+      "recommendation": "77% positive · 1.8K reviews · 63% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:4064510",
       "title": "MOLE",
       "salePrice": 8.44,
@@ -15214,20 +16109,6 @@
       "genres": [
         "Racing",
         "Sports"
-      ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:1012840",
-      "title": "Moons of Madness",
-      "salePrice": 5.99,
-      "normalPrice": 24.99,
-      "storeName": "Fanatical",
-      "dealId": "76F71RveFVms6lukeza0%2BtzGeBrFAqfDDJsxw5%2FBZ54%3D",
-      "dealScore": 71,
-      "recommendation": "77% positive · 1.2K reviews · 76% off",
-      "genres": [
-        "Adventure"
       ],
       "free": false
     },
@@ -15320,6 +16201,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:1048100",
+      "title": "Peekaboo",
+      "salePrice": 0.74,
+      "normalPrice": 2.99,
+      "storeName": "Steam",
+      "dealId": "LLsDY77J3j2589YuzbSD3qfL4v4q1AzuWbPk4GfXiWw%3D",
+      "dealScore": 71,
+      "recommendation": "82% positive · 874 reviews · 75% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:205610",
       "title": "Port Royale 3",
       "salePrice": 3,
@@ -15360,6 +16253,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:4249100",
+      "title": "Resident Evil (1996)",
+      "salePrice": 4.73,
+      "normalPrice": 9.99,
+      "storeName": "Gamesplanet",
+      "dealId": "%2Fvrw1EMNmGegfK5dqCl6AzgbKG%2B%2FopXBvDO2fBSwYnA%3D",
+      "dealScore": 71,
+      "recommendation": "91% positive · 1.9K reviews · 53% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:2787320",
       "title": "Revenge of the Savage Planet",
       "salePrice": 14.99,
@@ -15368,6 +16273,18 @@
       "dealId": "bANPf%2BRi9FriND5tdAuZ1kIeBws6fRNa9Uo7LppYApM%3D",
       "dealScore": 71,
       "recommendation": "88% positive · 1.6K reviews · 50% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2066520",
+      "title": "Ritual of Raven",
+      "salePrice": 6.65,
+      "normalPrice": 14.99,
+      "storeName": "Gamesplanet",
+      "dealId": "crFwimHwmvy7YS7y6zYvyGB3v%2BrnAU9isTNdojfmUlA%3D",
+      "dealScore": 71,
+      "recommendation": "88% positive · 334 reviews · 56% off",
       "genres": [],
       "free": false
     },
@@ -15481,7 +16398,9 @@
       "dealId": "o%2BSTZoqlTdS4Q61JxitHuG5DRGd3l%2BtWWw37N%2B77Zag%3D",
       "dealScore": 71,
       "recommendation": "91% positive · 380 reviews · 68% off",
-      "genres": [],
+      "genres": [
+        "Strategy"
+      ],
       "free": false
     },
     {
@@ -15496,6 +16415,18 @@
       "genres": [
         "Action"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:3929630",
+      "title": "Terrinoth: Heroes of Descent",
+      "salePrice": 18.68,
+      "normalPrice": 34.99,
+      "storeName": "Gamesplanet",
+      "dealId": "soMJviheRhQE3X9uV20939zS6DqzwurOYOtW28ZTbAY%3D",
+      "dealScore": 71,
+      "recommendation": "76% positive · 546 reviews · 47% off",
+      "genres": [],
       "free": false
     },
     {
@@ -15519,7 +16450,10 @@
       "dealId": "uTuz5S2rulx3dAswVEN4n0imAXmBkRe%2BUfCzUT8SdAs%3D",
       "dealScore": 71,
       "recommendation": "95% positive · 104 reviews · 64% off",
-      "genres": [],
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
       "free": false
     },
     {
@@ -15654,7 +16588,9 @@
       "dealId": "cDKifrbbnJ5JhCFbVYoailLFH1tcSgf3AafWpdvSRCk%3D",
       "dealScore": 70,
       "recommendation": "85% positive · 1.5K reviews · 68% off",
-      "genres": [],
+      "genres": [
+        "Simulation"
+      ],
       "free": false
     },
     {
@@ -15745,15 +16681,20 @@
       "free": false
     },
     {
-      "gameKey": "steam:2821610",
-      "title": "Echoes of the End: Enhanced Edition",
-      "salePrice": 11.99,
-      "normalPrice": 39.99,
-      "storeName": "Fanatical",
-      "dealId": "rbRsNuQvlOnaDiU49R6GGH8QEcZs95MsS16kbX53rhU%3D",
+      "gameKey": "steam:1172710",
+      "title": "Dune: Awakening",
+      "salePrice": 24.99,
+      "normalPrice": 49.99,
+      "storeName": "Gamesplanet",
+      "dealId": "CxOqZAfNRz1y5qVa9td6VKzuijjBNwqkwjkMRyJRjo0%3D",
       "dealScore": 70,
-      "recommendation": "78% positive · 1.8K reviews · 70% off",
-      "genres": [],
+      "recommendation": "73% positive · 48.6K reviews · 50% off",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Massively Multiplayer",
+        "RPG"
+      ],
       "free": false
     },
     {
@@ -15779,7 +16720,11 @@
       "dealId": "Hu5I6bx92Ft%2Fl%2BY8%2BBhmCnuf6tIiF3w4CVgBWP7CfPQ%3D",
       "dealScore": 70,
       "recommendation": "96% positive · 366 reviews · 49% off",
-      "genres": [],
+      "genres": [
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
       "free": false
     },
     {
@@ -15794,20 +16739,6 @@
       "genres": [
         "Action",
         "Strategy"
-      ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:1375400",
-      "title": "Ghosts n Goblins Resurrection",
-      "salePrice": 9.9,
-      "normalPrice": 29.99,
-      "storeName": "GamersGate",
-      "dealId": "xSPOr41VBl4stinmV8I2IXNErzrhnspQXWuEda1tMjg%3D",
-      "dealScore": 70,
-      "recommendation": "74% positive · 1.3K reviews · 67% off",
-      "genres": [
-        "Action"
       ],
       "free": false
     },
@@ -15867,18 +16798,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:1469370",
-      "title": "Lighthouse Keeper",
-      "salePrice": 1.79,
-      "normalPrice": 11.99,
-      "storeName": "Steam",
-      "dealId": "cTsFU42ew08GVDl53UB4St%2BNy9rK1mqcHgNU%2B3%2ByyX8%3D",
-      "dealScore": 70,
-      "recommendation": "80% positive · 338 reviews · 85% off",
-      "genres": [],
-      "free": false
-    },
-    {
       "gameKey": "steam:3919190",
       "title": "Obey the Voice",
       "salePrice": 3.99,
@@ -15888,21 +16807,6 @@
       "dealScore": 70,
       "recommendation": "85% positive · 748 reviews · 50% off",
       "genres": [],
-      "free": false
-    },
-    {
-      "gameKey": "steam:339850",
-      "title": "Overclocked: A History of Violence",
-      "salePrice": 2.99,
-      "normalPrice": 14.99,
-      "storeName": "GOG",
-      "dealId": "cfGLcFalEcEplOazZRAJ3cACSsx3tNRxe7egQ7wtgeo%3D",
-      "dealScore": 70,
-      "recommendation": "75% positive · 108 reviews · 80% off",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
       "free": false
     },
     {
@@ -16002,6 +16906,30 @@
         "Indie",
         "RPG"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:4249110",
+      "title": "Resident Evil 2 (1998)",
+      "salePrice": 4.73,
+      "normalPrice": 9.99,
+      "storeName": "Gamesplanet",
+      "dealId": "sUmVABB8fls8e3kFsQP3nXyafUKwxTkw2Xb3R9XSwRA%3D",
+      "dealScore": 70,
+      "recommendation": "90% positive · 1.2K reviews · 53% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:4249120",
+      "title": "Resident Evil 3 Nemesis (1999)",
+      "salePrice": 4.73,
+      "normalPrice": 9.99,
+      "storeName": "Gamesplanet",
+      "dealId": "JcxuUfQeawHzL47vFr5df8pYAZFpcdjo1s9SZGNmcxY%3D",
+      "dealScore": 70,
+      "recommendation": "89% positive · 1.2K reviews · 53% off",
+      "genres": [],
       "free": false
     },
     {
@@ -16109,7 +17037,9 @@
       "dealId": "3CWwqfGuDidQDLYL%2FKqNs91ZGVWNFVTZaQ8SrJ9PUhg%3D",
       "dealScore": 70,
       "recommendation": "87% positive · 5.8K reviews · 53% off",
-      "genres": [],
+      "genres": [
+        "Strategy"
+      ],
       "free": false
     },
     {
@@ -16121,7 +17051,9 @@
       "dealId": "kZf9y3lY98ihXdCAzuNKn7qr1cHBLNSqRvhOxnyl9vU%3D",
       "dealScore": 70,
       "recommendation": "89% positive · 342 reviews · 68% off",
-      "genres": [],
+      "genres": [
+        "Strategy"
+      ],
       "free": false
     },
     {
@@ -16186,20 +17118,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:402020",
-      "title": "The Park",
-      "salePrice": 3.11,
-      "normalPrice": 12.99,
-      "storeName": "Fanatical",
-      "dealId": "FQsiNkO42KpU63CpJbvuw2fO1z9C90%2BQvHSFltiyCkM%3D",
-      "dealScore": 70,
-      "recommendation": "71% positive · 1.7K reviews · 76% off",
-      "genres": [
-        "Adventure"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:1309710",
       "title": "The Stone of Madness",
       "salePrice": 9.89,
@@ -16213,6 +17131,30 @@
         "RPG",
         "Strategy"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:704850",
+      "title": "Thief Simulator",
+      "salePrice": 19.96,
+      "normalPrice": 39.98,
+      "storeName": "Steam",
+      "dealId": "cWJx2npu%2B18hLlxGy%2BSXTEB03HQD2Yy2XbETGFDv2EM%3D",
+      "dealScore": 70,
+      "recommendation": "88% positive · 11.5K reviews · 50% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:70640",
+      "title": "Worms",
+      "salePrice": 1.49,
+      "normalPrice": 7.99,
+      "storeName": "Gamesplanet",
+      "dealId": "svcYhk0VvU55zJ%2BEeYBfNhVUDJnpX0nbEWp70DQagpY%3D",
+      "dealScore": 70,
+      "recommendation": "84% positive · 474 reviews · 81% off",
+      "genres": [],
       "free": false
     },
     {
@@ -16266,6 +17208,33 @@
         "Action",
         "RPG"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:4249150",
+      "title": "Breath of Fire IV",
+      "salePrice": 4.73,
+      "normalPrice": 9.99,
+      "storeName": "Gamesplanet",
+      "dealId": "IL7pEojQke2EwyExzbhSzcRpyXzACh6t6qWWbbFse60%3D",
+      "dealScore": 69,
+      "recommendation": "76% positive · 680 reviews · 53% off",
+      "genres": [
+        "Adventure",
+        "RPG"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:885150",
+      "title": "Capcom Beat 'Em Up Bundle",
+      "salePrice": 9.24,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "PZqoT3nO2K4KbKMKqRCvRstHyKp%2F4qGD2oABvytQAd4%3D",
+      "dealScore": 69,
+      "recommendation": "87% positive · 1.1K reviews · 54% off",
+      "genres": [],
       "free": false
     },
     {
@@ -16528,6 +17497,20 @@
       "dealId": "peTkmvDJRAZCjdW5bOMcg9HJsWMHC2T5edi5%2BUUyKQA%3D",
       "dealScore": 69,
       "recommendation": "84% positive · 527 reviews · 68% off",
+      "genres": [
+        "Strategy"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2083210",
+      "title": "Super Woden GP 2",
+      "salePrice": 6.49,
+      "normalPrice": 12.99,
+      "storeName": "Steam",
+      "dealId": "5P6uEZSV80UgSqMeHNVm1WBh44g5bfcMqcxCzNwV4Ls%3D",
+      "dealScore": 69,
+      "recommendation": "88% positive · 1K reviews · 50% off",
       "genres": [],
       "free": false
     },
@@ -16544,21 +17527,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:2523770",
-      "title": "The Lord of the Rings: War in the North Legacy Edition",
-      "salePrice": 9.99,
-      "normalPrice": 19.99,
-      "storeName": "GamersGate",
-      "dealId": "YfTe9TDWoz3CQm74dGMus5Sd8Ue05Qq60GKFV2yMswA%3D",
-      "dealScore": 69,
-      "recommendation": "83% positive · 1.3K reviews · 50% off",
-      "genres": [
-        "Action",
-        "RPG"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:909470",
       "title": "Touch Type Tale - Strategic Typing",
       "salePrice": 7.59,
@@ -16567,7 +17535,10 @@
       "dealId": "0Pa7bEbRdsra8mAcod86xogRRyDfE8y2BNAAY9NXZUU%3D",
       "dealScore": 69,
       "recommendation": "89% positive · 112 reviews · 62% off",
-      "genres": [],
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
       "free": false
     },
     {
@@ -16610,6 +17581,18 @@
       "genres": [
         "Strategy"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:70620",
+      "title": "Worms Crazy Golf",
+      "salePrice": 1.84,
+      "normalPrice": 9.99,
+      "storeName": "Gamesplanet",
+      "dealId": "zK9AUPbDoOio4MrORjf%2BucM%2BItjKoqZuPiAF0hEsyVM%3D",
+      "dealScore": 69,
+      "recommendation": "82% positive · 411 reviews · 82% off",
+      "genres": [],
       "free": false
     },
     {
@@ -16664,6 +17647,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:1459360",
+      "title": "Brain Break",
+      "salePrice": 0.49,
+      "normalPrice": 4.99,
+      "storeName": "Steam",
+      "dealId": "vkVnoTjN4WnCfTFHzRxNJvBx%2BH9nwhesf8kAQ3yovQo%3D",
+      "dealScore": 68,
+      "recommendation": "75% positive · 169 reviews · 90% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:296210",
       "title": "Brigade E5 - New Jagged Union",
       "salePrice": 0.8,
@@ -16703,6 +17698,33 @@
       "free": false
     },
     {
+      "gameKey": "steam:1502380",
+      "title": "Combat Mission Black Sea",
+      "salePrice": 19.19,
+      "normalPrice": 59.99,
+      "storeName": "Fanatical",
+      "dealId": "8qByplMOcjIyGNMO2TAZzRM0noxmBLJO7lgn8RXpYDs%3D",
+      "dealScore": 68,
+      "recommendation": "81% positive · 426 reviews · 68% off",
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:3219180",
+      "title": "Cursemark",
+      "salePrice": 9.52,
+      "normalPrice": 20.98,
+      "storeName": "Steam",
+      "dealId": "yLab7jWzMRtenX4%2FcRuvQwYaFaKNRGwFKAztSSSs3dM%3D",
+      "dealScore": 68,
+      "recommendation": "86% positive · 649 reviews · 55% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:94174",
       "title": "Dark Souls III Deluxe Edition",
       "salePrice": 42.49,
@@ -16711,6 +17733,18 @@
       "dealId": "oOy5ip04hrk9HEgIjx6FQb%2FDC25Chnej1b%2FHj0%2F6Mis%3D",
       "dealScore": 68,
       "recommendation": "94% positive · 282.9K reviews · 50% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1102780",
+      "title": "Desert Of The Dead",
+      "salePrice": 0.49,
+      "normalPrice": 4.99,
+      "storeName": "Steam",
+      "dealId": "JKjfH4bdGWuu9WKA005xWOT%2FRGilNEV5tU1AbABxcso%3D",
+      "dealScore": 68,
+      "recommendation": "70% positive · 396 reviews · 90% off",
       "genres": [],
       "free": false
     },
@@ -16727,6 +17761,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:4249140",
+      "title": "Dino Crisis 2",
+      "salePrice": 4.73,
+      "normalPrice": 9.99,
+      "storeName": "Gamesplanet",
+      "dealId": "fFoh3maZSN9VdXzSEOhK3evweRX%2FPpjM51q9icV%2BmB0%3D",
+      "dealScore": 68,
+      "recommendation": "88% positive · 806 reviews · 53% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:2164310",
       "title": "Escape From Lavender Island",
       "salePrice": 5,
@@ -16735,6 +17781,30 @@
       "dealId": "%2FE%2BiFYsFr%2FLyqtSx9jGcnZBWRZHkMqhBWEBJS7HywqI%3D",
       "dealScore": 68,
       "recommendation": "97% positive · 209 reviews · 50% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1500940",
+      "title": "Far Lands",
+      "salePrice": 11.69,
+      "normalPrice": 17.99,
+      "storeName": "Steam",
+      "dealId": "Mjm3dj4sEbOihWIWBnomqNEwL7n25yPqnsJgfBZwJ58%3D",
+      "dealScore": 68,
+      "recommendation": "89% positive · 1.7K reviews · 35% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:4731620",
+      "title": "Fortune Mill",
+      "salePrice": 4.95,
+      "normalPrice": 7.99,
+      "storeName": "Steam",
+      "dealId": "zbpwBflCeUbLtUh0ySfZuk8ZIOi%2B7uEvD424tB05S2Q%3D",
+      "dealScore": 68,
+      "recommendation": "83% positive · 2.6K reviews · 38% off",
       "genres": [],
       "free": false
     },
@@ -16759,7 +17829,11 @@
       "dealId": "P5gDkBGO5jZzsMVQPA3SIL773wlNpBA17rihlCJXuFY%3D",
       "dealScore": 68,
       "recommendation": "87% positive · 100 reviews · 88% off",
-      "genres": [],
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
       "free": false
     },
     {
@@ -16771,6 +17845,34 @@
       "dealId": "HlCvB1Qt77np0N1OtNZ1mV3NEBc2%2Bm8lQJwLbOnClXM%3D",
       "dealScore": 68,
       "recommendation": "83% positive · 100 reviews · 60% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2399420",
+      "title": "Le Mans Ultimate",
+      "salePrice": 17.35,
+      "normalPrice": 39.99,
+      "storeName": "GameBillet",
+      "dealId": "K8E3iQpwdM4sAhqDN%2BWOcAqwNC83Y%2F7ld5R4qiQZERY%3D",
+      "dealScore": 68,
+      "recommendation": "78% positive · 7.3K reviews · 57% off",
+      "genres": [
+        "Racing",
+        "Simulation",
+        "Sports"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:743900",
+      "title": "Mega Man X Legacy Collection 2",
+      "salePrice": 7.44,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "yBrylnVdRpJP64OtlzKQY2GBb2e3kcHyLc4FHLAqvPo%3D",
+      "dealScore": 68,
+      "recommendation": "74% positive · 744 reviews · 63% off",
       "genres": [],
       "free": false
     },
@@ -16894,7 +17996,9 @@
       "dealId": "PT8RLL5%2FCUYW7IqfU3bt3Zfzl5flcU0qLHMRVSctNB0%3D",
       "dealScore": 68,
       "recommendation": "84% positive · 192 reviews · 68% off",
-      "genres": [],
+      "genres": [
+        "Strategy"
+      ],
       "free": false
     },
     {
@@ -16924,7 +18028,7 @@
       "storeName": "Epic Games Store",
       "dealId": "JmJbWxWJMTSEUVfAwZsSt8hmhMwOT4rA%2BirxA%2FDWMic%3D",
       "dealScore": 68,
-      "recommendation": "73% positive · 769 reviews · 93% off",
+      "recommendation": "73% positive · 770 reviews · 93% off",
       "genres": [
         "Action",
         "Indie",
@@ -16942,6 +18046,18 @@
       "dealId": "mqbycoEwV%2BYTKw%2FVAZUPI0GJWuG95AfDGOgxsYRj428%3D",
       "dealScore": 68,
       "recommendation": "89% positive · 1K reviews · 50% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1315320",
+      "title": "The Necromancers Tale",
+      "salePrice": 14.99,
+      "normalPrice": 24.99,
+      "storeName": "Steam",
+      "dealId": "%2FqDcLuGRm3%2FCu11Y9395kVHsBlDB45J7uYR0BchbOVU%3D",
+      "dealScore": 68,
+      "recommendation": "90% positive · 990 reviews · 40% off",
       "genres": [],
       "free": false
     },
@@ -17057,18 +18173,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:287070",
-      "title": "Battle Academy",
-      "salePrice": 1.19,
-      "normalPrice": 14.99,
-      "storeName": "Fanatical",
-      "dealId": "cWBF5Fd698PMa5IT0z3iY2rXQBvXWZ%2BEbdVAC6bEcQM%3D",
-      "dealScore": 67,
-      "recommendation": "84% positive · 256 reviews · 92% off",
-      "genres": [],
-      "free": false
-    },
-    {
       "gameKey": "steam:598780",
       "title": "Boreal Blade",
       "salePrice": 0.59,
@@ -17105,26 +18209,14 @@
       "free": false
     },
     {
-      "gameKey": "steam:1502380",
-      "title": "Combat Mission Black Sea",
-      "salePrice": 19.19,
-      "normalPrice": 59.99,
-      "storeName": "Fanatical",
-      "dealId": "8qByplMOcjIyGNMO2TAZzRM0noxmBLJO7lgn8RXpYDs%3D",
+      "gameKey": "steam:4249130",
+      "title": "Dino Crisis",
+      "salePrice": 4.73,
+      "normalPrice": 9.99,
+      "storeName": "Gamesplanet",
+      "dealId": "BO0C2uHVwWtRLB5b%2FvPqv5Lxo3wv6CqTsTPJucAw9co%3D",
       "dealScore": 67,
-      "recommendation": "81% positive · 426 reviews · 68% off",
-      "genres": [],
-      "free": false
-    },
-    {
-      "gameKey": "steam:1500940",
-      "title": "Far Lands",
-      "salePrice": 11.69,
-      "normalPrice": 17.99,
-      "storeName": "Steam",
-      "dealId": "Mjm3dj4sEbOihWIWBnomqNEwL7n25yPqnsJgfBZwJ58%3D",
-      "dealScore": 67,
-      "recommendation": "89% positive · 1.7K reviews · 35% off",
+      "recommendation": "82% positive · 1K reviews · 53% off",
       "genres": [],
       "free": false
     },
@@ -17212,6 +18304,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:2246340",
+      "title": "Monster Hunter Wilds",
+      "salePrice": 27.27,
+      "normalPrice": 39.99,
+      "storeName": "Gamesplanet",
+      "dealId": "3fPSmXQ3obxeVl%2FVqrHWb3ttLv%2B1o7MAY37Mqbd6f7E%3D",
+      "dealScore": 67,
+      "recommendation": "71% positive · 87.3K reviews · 32% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:3256150",
       "title": "Moomintroll: Winters Warmth",
       "salePrice": 13.39,
@@ -17219,7 +18323,7 @@
       "storeName": "Fanatical",
       "dealId": "IAsL4thJwiuX11rgvMVjVzf9NSmVISVM35jJyVGKWbs%3D",
       "dealScore": 67,
-      "recommendation": "97% positive · 817 reviews · 33% off",
+      "recommendation": "97% positive · 818 reviews · 33% off",
       "genres": [
         "Adventure",
         "Indie",
@@ -17240,21 +18344,6 @@
         "Action",
         "Adventure",
         "RPG"
-      ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:3764200",
-      "title": "Resident Evil Requiem",
-      "salePrice": 57.39,
-      "normalPrice": 69.99,
-      "storeName": "GreenManGaming",
-      "dealId": "PvQOUPfbx1dTnDCceRO7vGV3KwR5%2FXHhsWfytMMrHFU%3D",
-      "dealScore": 67,
-      "recommendation": "96% positive · 59K reviews · 18% off",
-      "genres": [
-        "Action",
-        "Adventure"
       ],
       "free": false
     },
@@ -17449,6 +18538,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:2780710",
+      "title": "Asgards Fall Viking Survivors",
+      "salePrice": 4.99,
+      "normalPrice": 9.99,
+      "storeName": "Steam",
+      "dealId": "X0SyWDGwnFIqvcfC0AwKFJ%2Bq94Bzh6ivZo9avQIqXbo%3D",
+      "dealScore": 66,
+      "recommendation": "79% positive · 1.4K reviews · 50% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:1421290",
       "title": "Battle Shapers",
       "salePrice": 20.98,
@@ -17485,6 +18586,20 @@
       "free": false
     },
     {
+      "gameKey": "steam:2400430",
+      "title": "Capcom Fighting Collection 2",
+      "salePrice": 20,
+      "normalPrice": 39.99,
+      "storeName": "GamersGate",
+      "dealId": "IbtOZjgnWryJkcKARfLYo7P8gVtwYkKG9LsxNHdKEYA%3D",
+      "dealScore": 66,
+      "recommendation": "85% positive · 767 reviews · 50% off",
+      "genres": [
+        "Action"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:1265220",
       "title": "Cauldrons of War - Barbarossa",
       "salePrice": 7.49,
@@ -17504,7 +18619,7 @@
       "storeName": "Fanatical",
       "dealId": "%2BDvAjalkbUJOxzNVR8N9QjhDVmuEMo3XeXeJB9jYQks%3D",
       "dealScore": 66,
-      "recommendation": "93% positive · 6.2K reviews · 30% off",
+      "recommendation": "93% positive · 6.3K reviews · 30% off",
       "genres": [
         "Action"
       ],
@@ -17546,7 +18661,7 @@
       "storeName": "IndieGala",
       "dealId": "mRKnBg4iVYKAK3OspqzQtyjwpa8QiMKLEppNC5HDtlQ%3D",
       "dealScore": 66,
-      "recommendation": "95% positive · 577 reviews · 28% off",
+      "recommendation": "95% positive · 670 reviews · 28% off",
       "genres": [
         "Action",
         "Casual",
@@ -17583,18 +18698,6 @@
         "Massively Multiplayer",
         "RPG"
       ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:2168260",
-      "title": "Forgotten Seas",
-      "salePrice": 9.99,
-      "normalPrice": 24.99,
-      "storeName": "Fanatical",
-      "dealId": "xUDhpgSETOqSqYoe3t9bC%2B06TZRJoISsIH3IT9oNJKw%3D",
-      "dealScore": 66,
-      "recommendation": "75% positive · 486 reviews · 60% off",
-      "genres": [],
       "free": false
     },
     {
@@ -17645,7 +18748,19 @@
       "storeName": "Steam",
       "dealId": "aHoY1cXAdMOyJ5OMJ44bysvVwG7q%2B5ZNcOb7pL8oPjA%3D",
       "dealScore": 66,
-      "recommendation": "83% positive · 165 reviews · 40% off",
+      "recommendation": "82% positive · 193 reviews · 40% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2510710",
+      "title": "Kunitsu-Gami: Path of the Goddess",
+      "salePrice": 27.27,
+      "normalPrice": 39.99,
+      "storeName": "Gamesplanet",
+      "dealId": "Et21W%2BRuxw8nDTm8GvTZ6ymbgV%2B7HLnsA%2BixJrJMz8M%3D",
+      "dealScore": 66,
+      "recommendation": "92% positive · 1.9K reviews · 32% off",
       "genres": [],
       "free": false
     },
@@ -17658,6 +18773,18 @@
       "dealId": "MyW8w4Lt93%2BBpY3r%2FkISfEo9khI4%2BwAOO1cLplGcXLc%3D",
       "dealScore": 66,
       "recommendation": "97% positive · 26.4K reviews · 20% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2019760",
+      "title": "Necrophosis",
+      "salePrice": 8.79,
+      "normalPrice": 15.99,
+      "storeName": "Steam",
+      "dealId": "Sqluljet0%2BKAAGY6I7vVWBZGpFMb9LJhv5xs5O%2F6Aoc%3D",
+      "dealScore": 66,
+      "recommendation": "88% positive · 815 reviews · 45% off",
       "genres": [],
       "free": false
     },
@@ -17686,21 +18813,6 @@
         "RPG",
         "Simulation",
         "Strategy"
-      ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:3357650",
-      "title": "PRAGMATA",
-      "salePrice": 49.19,
-      "normalPrice": 59.99,
-      "storeName": "GreenManGaming",
-      "dealId": "lvNtMLPDZSHQ95cZriW8NOjeWZpJQ9MnsZJvzlxm%2BLA%3D",
-      "dealScore": 66,
-      "recommendation": "97% positive · 17.9K reviews · 18% off",
-      "genres": [
-        "Action",
-        "Adventure"
       ],
       "free": false
     },
@@ -17846,7 +18958,10 @@
       "dealId": "GOgx7rzsROywtnjdKgplvC4JTa3oMiLCl9xz%2FXSgWkk%3D",
       "dealScore": 65,
       "recommendation": "79% positive · 205 reviews · 93% off",
-      "genres": [],
+      "genres": [
+        "Action",
+        "Strategy"
+      ],
       "free": false
     },
     {
@@ -17862,6 +18977,18 @@
         "Action",
         "Indie"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1229900",
+      "title": "ARIA CHRONICLE",
+      "salePrice": 8.99,
+      "normalPrice": 17.99,
+      "storeName": "Steam",
+      "dealId": "aMAx8eh2xlG16vWrycD1IwFeWe8vpsAL4hBsMpwAe%2F8%3D",
+      "dealScore": 65,
+      "recommendation": "79% positive · 1.1K reviews · 50% off",
+      "genres": [],
       "free": false
     },
     {
@@ -17928,6 +19055,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:4018550",
+      "title": "Cat Isle",
+      "salePrice": 4.19,
+      "normalPrice": 5.99,
+      "storeName": "Steam",
+      "dealId": "ikcaa6QhheNQ2G9D5CJKdVsh2%2B%2FSpTGg%2FTPYY7YLYTY%3D",
+      "dealScore": 65,
+      "recommendation": "96% positive · 209 reviews · 30% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:1497230",
       "title": "Cauldrons of War - Stalingrad",
       "salePrice": 7.49,
@@ -17959,7 +19098,7 @@
       "storeName": "GameBillet",
       "dealId": "0gQegsN1LMVuPU8juIQy3a0tnFTvkzu5155i%2BiImlVA%3D",
       "dealScore": 65,
-      "recommendation": "95% positive · 8.3K reviews · 17% off",
+      "recommendation": "95% positive · 8.4K reviews · 17% off",
       "genres": [],
       "free": false
     },
@@ -18013,6 +19152,18 @@
       "dealId": "TOcH%2BLFFhpshg8crh2YtbQHAcKFZIc0Uc39YkpTdwKk%3D",
       "dealScore": 65,
       "recommendation": "89% positive · 296 reviews · 60% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2748340",
+      "title": "Goblin Cleanup",
+      "salePrice": 11.36,
+      "normalPrice": 19.99,
+      "storeName": "Gamesplanet",
+      "dealId": "9ZcxIpwNGH1g7tfoPalxNrON6%2F%2FYqPcsGaWTF8RV4jY%3D",
+      "dealScore": 65,
+      "recommendation": "87% positive · 1.7K reviews · 43% off",
       "genres": [],
       "free": false
     },
@@ -18089,6 +19240,18 @@
       "dealId": "Ijd4FJdaD6RY70x8eIWYVNlI2s1jsn4orm8c0zJH3nE%3D",
       "dealScore": 65,
       "recommendation": "74% positive · 367 reviews · 50% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1092790",
+      "title": "Inscryption",
+      "salePrice": 19.33,
+      "normalPrice": 22.98,
+      "storeName": "Steam",
+      "dealId": "5x80sxULCF12mEigMZ4wmNZTXD1vwG%2BDrwb8%2FdSYOpY%3D",
+      "dealScore": 65,
+      "recommendation": "96% positive · 77.4K reviews · 16% off",
       "genres": [],
       "free": false
     },
@@ -18177,7 +19340,7 @@
       "storeName": "WinGameStore",
       "dealId": "Oz8PN4BIxXTKw2kR1eM6E116nex%2B9QmCxYLgnvth0B8%3D",
       "dealScore": 65,
-      "recommendation": "92% positive · 4.1K reviews · 36% off",
+      "recommendation": "92% positive · 4.2K reviews · 36% off",
       "genres": [],
       "free": false
     },
@@ -18206,6 +19369,23 @@
       "dealScore": 65,
       "recommendation": "83% positive · 1.2K reviews · 50% off",
       "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2536960",
+      "title": "Shadowveil: Legend of The Five Rings",
+      "salePrice": 10,
+      "normalPrice": 24.99,
+      "storeName": "GamersGate",
+      "dealId": "UpQGwP%2FvQ2kM4hMsmcw%2FYAqedKkZQjsDQFrHFXdIvFM%3D",
+      "dealScore": 65,
+      "recommendation": "74% positive · 470 reviews · 60% off",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
       "free": false
     },
     {
@@ -18287,6 +19467,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:3140180",
+      "title": "THYSIASTERY",
+      "salePrice": 9.61,
+      "normalPrice": 17.49,
+      "storeName": "Steam",
+      "dealId": "jiXZaL3sMl9oCN5HfNtDPxkMT%2BwwmhKVB%2Fq4wY%2BXK6Q%3D",
+      "dealScore": 65,
+      "recommendation": "80% positive · 386 reviews · 45% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:2190400",
       "title": "Toads of the Bayou",
       "salePrice": 4,
@@ -18311,6 +19503,30 @@
       "free": false
     },
     {
+      "gameKey": "steam:4218360",
+      "title": "Wall World Strategy",
+      "salePrice": 19.6,
+      "normalPrice": 37.98,
+      "storeName": "Steam",
+      "dealId": "BMnd49%2BnvzxX%2BiLtMM7qn0n%2BSWK0tmQt6RyBsJxP%2BoQ%3D",
+      "dealScore": 65,
+      "recommendation": "71% positive · 261 reviews · 48% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:4272020",
+      "title": "WOIM",
+      "salePrice": 6.99,
+      "normalPrice": 9.99,
+      "storeName": "Steam",
+      "dealId": "gNljUXzxL1zsfMJLvC9nE%2F52Ieqj9pZ2O7WvGoHkNtw%3D",
+      "dealScore": 65,
+      "recommendation": "97% positive · 100 reviews · 30% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:251530",
       "title": "Anomaly Korea",
       "salePrice": 0.37,
@@ -18319,7 +19535,10 @@
       "dealId": "0y66A5lYprcqmvqlBZcpsSDAxVW9NVWgbxSA2Lr%2FwUI%3D",
       "dealScore": 64,
       "recommendation": "74% positive · 230 reviews · 93% off",
-      "genres": [],
+      "genres": [
+        "Action",
+        "Strategy"
+      ],
       "free": false
     },
     {
@@ -18330,7 +19549,7 @@
       "storeName": "IndieGala",
       "dealId": "LfeGeJvkoCz4qippU9XAMpOH193PoTeibSY58om0t4g%3D",
       "dealScore": 64,
-      "recommendation": "97% positive · 141 reviews · 33% off",
+      "recommendation": "97% positive · 142 reviews · 33% off",
       "genres": [
         "Indie",
         "Strategy"
@@ -18358,6 +19577,18 @@
       "dealId": "ooBtsO2P5EPZ%2BxeZR3Fc2MNEaxzSg2p3KeI4us%2F6VM8%3D",
       "dealScore": 64,
       "recommendation": "78% positive · 307 reviews · 50% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2078350",
+      "title": "Bluey: The Videogame",
+      "salePrice": 13.49,
+      "normalPrice": 29.99,
+      "storeName": "Steam",
+      "dealId": "vKbm55mCX9HPjItoOuedXWVweWzSucCjdqNxd8xvU3o%3D",
+      "dealScore": 64,
+      "recommendation": "73% positive · 517 reviews · 55% off",
       "genres": [],
       "free": false
     },
@@ -18546,6 +19777,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:1951780",
+      "title": "Jumping Jazz Cats",
+      "salePrice": 2.07,
+      "normalPrice": 8.99,
+      "storeName": "Gamesplanet",
+      "dealId": "4NDJvqggummZ4mZ0Qxow0ZJVmEJ693yLA3ckRSTPeyE%3D",
+      "dealScore": 64,
+      "recommendation": "73% positive · 152 reviews · 77% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:272040",
       "title": "KAMI",
       "salePrice": 1.19,
@@ -18606,6 +19849,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:4014100",
+      "title": "Model Kit Shop Simulator",
+      "salePrice": 6.49,
+      "normalPrice": 9.99,
+      "storeName": "Steam",
+      "dealId": "EuWC0cu4Fn0Q02sN7viBecOir3HKq6ezqkJi6pfl2EE%3D",
+      "dealScore": 64,
+      "recommendation": "88% positive · 127 reviews · 35% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:1842480",
       "title": "NeuraGun",
       "salePrice": 0.83,
@@ -18635,6 +19890,30 @@
       "free": false
     },
     {
+      "gameKey": "steam:1186207",
+      "title": "Okami and Kunitsu-Gami Bundle",
+      "salePrice": 31.78,
+      "normalPrice": 49.99,
+      "storeName": "Gamesplanet",
+      "dealId": "QfYN2Hy%2B0ClDHvkV835ow4THbslorxMltvX61qVj55c%3D",
+      "dealScore": 64,
+      "recommendation": "92% positive · 10.3K reviews · 36% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:1952520",
+      "title": "PAW Patrol World",
+      "salePrice": 19.99,
+      "normalPrice": 39.99,
+      "storeName": "Steam",
+      "dealId": "eYAM5bYsurQj4F%2F0C%2B0rPP%2Fio5XjXGkEPmgefZEvm8E%3D",
+      "dealScore": 64,
+      "recommendation": "88% positive · 152 reviews · 50% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:2601940",
       "title": "Pinball Spire",
       "salePrice": 7.12,
@@ -18655,6 +19934,22 @@
       "dealId": "E4iShk6i8sfya47pYzjhEu%2BYhChjHqyClK7HVZvUWZE%3D",
       "dealScore": 64,
       "recommendation": "84% positive · 121 reviews · 57% off",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:3255890",
+      "title": "Relooted",
+      "salePrice": 9.74,
+      "normalPrice": 14.99,
+      "storeName": "Steam",
+      "dealId": "g6l%2BEoU5QjAu3uKiqL4iyRFPf42SWu%2BKeb13YLOZHK8%3D",
+      "dealScore": 64,
+      "recommendation": "87% positive · 271 reviews · 35% off",
       "genres": [],
       "free": false
     },
@@ -18697,7 +19992,9 @@
       "dealId": "8Wn9EmlAYFl3IXmYBXRuh2s5TAYjri6eqeStHhSgby0%3D",
       "dealScore": 64,
       "recommendation": "95% positive · 1.5K reviews · 30% off",
-      "genres": [],
+      "genres": [
+        "Action"
+      ],
       "free": false
     },
     {
@@ -18800,7 +20097,13 @@
       "dealId": "HV0EMpd2JKeNU3PLMrIqnXpgk0C7%2BsDtx2VSaWBXTLs%3D",
       "dealScore": 63,
       "recommendation": "75% positive · 916 reviews · 57% off",
-      "genres": [],
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
       "free": false
     },
     {
@@ -18852,6 +20155,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:2261430",
+      "title": "LumenTale: Memories of Trey",
+      "salePrice": 16.99,
+      "normalPrice": 24.99,
+      "storeName": "Gamesplanet",
+      "dealId": "p291OqAvLY5%2Fa%2B0YF7yCVwy1dlvoCPLLvkKDT%2B0U8Ho%3D",
+      "dealScore": 63,
+      "recommendation": "71% positive · 1.2K reviews · 32% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:923100",
       "title": "Moduwar",
       "salePrice": 7.49,
@@ -18876,6 +20191,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:753640",
+      "title": "Outer Wilds",
+      "salePrice": 19.15,
+      "normalPrice": 24.99,
+      "storeName": "Fanatical",
+      "dealId": "KQz7mWTccE66N3sIk6i9l5kOJy8fPKL%2FWyTvX%2Bo8bVQ%3D",
+      "dealScore": 63,
+      "recommendation": "95% positive · 54.3K reviews · 23% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:2680280",
       "title": "PAPERHEAD",
       "salePrice": 14.99,
@@ -18883,7 +20210,7 @@
       "storeName": "WinGameStore",
       "dealId": "FZRgHp%2BO5TSVkkd7gnW8%2Fl361sFgvE8erV4amyDHV6A%3D",
       "dealScore": 63,
-      "recommendation": "96% positive · 987 reviews · 25% off",
+      "recommendation": "96% positive · 990 reviews · 25% off",
       "genres": [],
       "free": false
     },
@@ -18939,6 +20266,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:3464370",
+      "title": "Sani Yangs Laboratory",
+      "salePrice": 17.49,
+      "normalPrice": 24.99,
+      "storeName": "Steam",
+      "dealId": "4yZ4ytkeKwdlnfKz0drh65VK8%2FaPTiItwcHfZMtcZ88%3D",
+      "dealScore": 63,
+      "recommendation": "98% positive · 1.2K reviews · 30% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:1631270",
       "title": "StarRupture",
       "salePrice": 14.38,
@@ -18959,7 +20298,10 @@
       "dealId": "TTxlclMwc23tjhAGCNgb%2BitgMeE4gMsmoRneLZF1M9M%3D",
       "dealScore": 63,
       "recommendation": "76% positive · 669 reviews · 57% off",
-      "genres": [],
+      "genres": [
+        "Indie",
+        "RPG"
+      ],
       "free": false
     },
     {
@@ -19113,7 +20455,7 @@
       "storeName": "GameBillet",
       "dealId": "SXJRp6vpULgOjbP0XR1FN%2FLGq%2FzUAsAInnElluDRv%2FQ%3D",
       "dealScore": 62,
-      "recommendation": "97% positive · 839 reviews · 17% off",
+      "recommendation": "97% positive · 840 reviews · 17% off",
       "genres": [],
       "free": false
     },
@@ -19130,23 +20472,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:4149040",
-      "title": "Drillbound",
-      "salePrice": 2.76,
-      "normalPrice": 3.99,
-      "storeName": "Gamesplanet",
-      "dealId": "k4I%2F5e%2FOKS0F5egLkpFFJqX0TnDDmrx4mpq47nYFFGk%3D",
-      "dealScore": 62,
-      "recommendation": "87% positive · 285 reviews · 31% off",
-      "genres": [
-        "Casual",
-        "Indie",
-        "Simulation",
-        "Strategy"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:3526710",
       "title": "Everything is Crab: The Animal Evolution Roguelite",
       "salePrice": 7.99,
@@ -19155,7 +20480,12 @@
       "dealId": "00T2%2BKPpVk%2FCgoVKFRwAOhGJGbDCnADh0pixTtqofvQ%3D",
       "dealScore": 62,
       "recommendation": "88% positive · 4.1K reviews · 20% off",
-      "genres": [],
+      "genres": [
+        "Action",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
       "free": false
     },
     {
@@ -19184,6 +20514,23 @@
         "Casual",
         "Indie",
         "RPG"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2168260",
+      "title": "Forgotten Seas",
+      "salePrice": 9.99,
+      "normalPrice": 24.99,
+      "storeName": "Fanatical",
+      "dealId": "xUDhpgSETOqSqYoe3t9bC%2B06TZRJoISsIH3IT9oNJKw%3D",
+      "dealScore": 62,
+      "recommendation": "75% positive · 486 reviews · 60% off",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Simulation"
       ],
       "free": false
     },
@@ -19219,7 +20566,7 @@
       "storeName": "Fanatical",
       "dealId": "pgZd5JA6o3p16zVr86fqG0YaWBwJbd7JbQfdPW1gU9U%3D",
       "dealScore": 62,
-      "recommendation": "85% positive · 251 reviews · 37% off",
+      "recommendation": "85% positive · 256 reviews · 37% off",
       "genres": [
         "Adventure",
         "Indie"
@@ -19265,7 +20612,10 @@
       "dealId": "7GgMRpMS9Ir77Y9Qz0o9P1ssr6bGL%2F8SR6c0UrM%2Bsvk%3D",
       "dealScore": 62,
       "recommendation": "71% positive · 374 reviews · 48% off",
-      "genres": [],
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
       "free": false
     },
     {
@@ -19284,14 +20634,14 @@
       "free": false
     },
     {
-      "gameKey": "steam:1318240",
-      "title": "Shields of Loyalty",
-      "salePrice": 8.69,
-      "normalPrice": 19.99,
+      "gameKey": "steam:1184790",
+      "title": "SCP: Fragmented Minds",
+      "salePrice": 5.94,
+      "normalPrice": 9.99,
       "storeName": "Fanatical",
-      "dealId": "Lazm0lryql6qJeUnHxlqUm301g0KGINoYXP5hXUMJig%3D",
+      "dealId": "5ZBGf6tLAT6oU1mVtmDBxe9GxwoHFQ1J1Em6Rdl6QDQ%3D",
       "dealScore": 62,
-      "recommendation": "76% positive · 134 reviews · 57% off",
+      "recommendation": "91% positive · 1.3K reviews · 41% off",
       "genres": [],
       "free": false
     },
@@ -19316,6 +20666,20 @@
       "dealId": "jcCRw3Fs8jNWtyVMVkoW1yLHGBVyT%2BXpqtJnpomGDv4%3D",
       "dealScore": 62,
       "recommendation": "81% positive · 2K reviews · 45% off",
+      "genres": [
+        "Strategy"
+      ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2291340",
+      "title": "The Baby in Yellow",
+      "salePrice": 6.29,
+      "normalPrice": 8.99,
+      "storeName": "Steam",
+      "dealId": "dJaqGhcWwA5o0CkvzjLXtmV3ObSmxMHAKDMIcq4xSCs%3D",
+      "dealScore": 62,
+      "recommendation": "96% positive · 958 reviews · 30% off",
       "genres": [],
       "free": false
     },
@@ -19327,7 +20691,7 @@
       "storeName": "Fanatical",
       "dealId": "24YgIjsHDDhri390%2BJh8ERfT3%2F3S1WGDHvbzCKEI3gs%3D",
       "dealScore": 62,
-      "recommendation": "77% positive · 651 reviews · 40% off",
+      "recommendation": "77% positive · 652 reviews · 40% off",
       "genres": [
         "Action",
         "Indie",
@@ -19441,7 +20805,7 @@
       "storeName": "GameBillet",
       "dealId": "xQW2iIZIcNisQcUs%2BgNiDCGMRQDHwMXEMA8Fe2sKlR0%3D",
       "dealScore": 61,
-      "recommendation": "98% positive · 744 reviews · 16% off",
+      "recommendation": "98% positive · 745 reviews · 16% off",
       "genres": [],
       "free": false
     },
@@ -19501,7 +20865,7 @@
       "storeName": "Steam",
       "dealId": "JdZTi%2FYlmk1ebjkDH%2FjQ9p5Ik%2FaFYO0vVMFsrUUcyfg%3D",
       "dealScore": 61,
-      "recommendation": "85% positive · 449 reviews · 40% off",
+      "recommendation": "85% positive · 450 reviews · 40% off",
       "genres": [],
       "free": false
     },
@@ -19542,6 +20906,18 @@
       "dealId": "3TIEDeWZnfXrBIW%2BBt4tyTXdOh0xfewZPHXecKhpk9w%3D",
       "dealScore": 61,
       "recommendation": "87% positive · 6.3K reviews · 55% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2271930",
+      "title": "IfSunSets",
+      "salePrice": 11.99,
+      "normalPrice": 19.99,
+      "storeName": "Steam",
+      "dealId": "%2Feyt4fauyueLegruuphxELffRYxMR2oYAkbQGY7zRfU%3D",
+      "dealScore": 61,
+      "recommendation": "82% positive · 808 reviews · 40% off",
       "genres": [],
       "free": false
     },
@@ -19596,6 +20972,18 @@
       "genres": [
         "Action"
       ],
+      "free": false
+    },
+    {
+      "gameKey": "steam:3819640",
+      "title": "Megastore Simulator",
+      "salePrice": 9.79,
+      "normalPrice": 13.99,
+      "storeName": "Steam",
+      "dealId": "IC%2FQxPBQZCIqMlhQCuJJ1okxVRIbmEhATYgS8xIbRWc%3D",
+      "dealScore": 61,
+      "recommendation": "94% positive · 1.2K reviews · 30% off",
+      "genres": [],
       "free": false
     },
     {
@@ -19753,7 +21141,11 @@
       "dealId": "h3BSRyc44wN7XBWHuGHooRRVqMyrnVfpyKFQdHaQfo8%3D",
       "dealScore": 61,
       "recommendation": "88% positive · 107 reviews · 41% off",
-      "genres": [],
+      "genres": [
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
       "free": false
     },
     {
@@ -19837,19 +21229,9 @@
       "dealId": "lmQ8k4y3rEHXdjI67XKfLBuxpIMdKKxeGq8kBhBo9%2FI%3D",
       "dealScore": 60,
       "recommendation": "72% positive · 123 reviews · 60% off",
-      "genres": [],
-      "free": false
-    },
-    {
-      "gameKey": "steam:761620",
-      "title": "Beholder 2",
-      "salePrice": 9.99,
-      "normalPrice": 14.99,
-      "storeName": "WinGameStore",
-      "dealId": "mUJNmpVBPD5cRQI5cj%2BQGyEQaYWUBmE%2FP3K23KDT5wE%3D",
-      "dealScore": 60,
-      "recommendation": "81% positive · 1.1K reviews · 33% off",
-      "genres": [],
+      "genres": [
+        "Strategy"
+      ],
       "free": false
     },
     {
@@ -19909,7 +21291,10 @@
       "dealId": "kOftMJ8bydc4kcO04On%2FYGYMmxHkHNWxR77PsKhn2d4%3D",
       "dealScore": 60,
       "recommendation": "95% positive · 5.1K reviews · 18% off",
-      "genres": [],
+      "genres": [
+        "Indie",
+        "Simulation"
+      ],
       "free": false
     },
     {
@@ -19933,6 +21318,18 @@
       "dealId": "5rFTUGXLJHZ1lY2NmJ5Kx1qgBlHRQeLctVumUmjeaUs%3D",
       "dealScore": 60,
       "recommendation": "93% positive · 10K reviews · 27% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:3265230",
+      "title": "Cursed Companions",
+      "salePrice": 6.29,
+      "normalPrice": 8.99,
+      "storeName": "Steam",
+      "dealId": "%2Fa7UgEgPBUglNhRILfbyeen4VofNdnlbaUAcHGck8sw%3D",
+      "dealScore": 60,
+      "recommendation": "79% positive · 371 reviews · 30% off",
       "genres": [],
       "free": false
     },
@@ -19971,7 +21368,7 @@
       "storeName": "Steam",
       "dealId": "hTXzDYAwPKmruIMMsjYHGjcfgD4TsPgROv8dNkA4joY%3D",
       "dealScore": 60,
-      "recommendation": "90% positive · 813 reviews · 20% off",
+      "recommendation": "90% positive · 814 reviews · 20% off",
       "genres": [],
       "free": false
     },
@@ -20041,23 +21438,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:1138850",
-      "title": "Heavenly Bodies",
-      "salePrice": 16.54,
-      "normalPrice": 19.99,
-      "storeName": "GameBillet",
-      "dealId": "53fMzImfdThC%2FdHemllqhjAvnht%2BAfCUmQfHflvlAac%3D",
-      "dealScore": 60,
-      "recommendation": "95% positive · 2.3K reviews · 17% off",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie",
-        "Simulation"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:477160",
       "title": "Human: Fall Flat",
       "salePrice": 15.99,
@@ -20101,7 +21481,7 @@
       "storeName": "IndieGala",
       "dealId": "c1f%2FB8smrcqA%2BqvY5wK7X%2Bf9vOPGoW3XVm6%2BGtVtglg%3D",
       "dealScore": 60,
-      "recommendation": "86% positive · 504 reviews · 32% off",
+      "recommendation": "86% positive · 505 reviews · 32% off",
       "genres": [],
       "free": false
     },
@@ -20197,7 +21577,7 @@
       "storeName": "GreenManGaming",
       "dealId": "qDUaiyiW6xIGfril5Nia3sJ%2BCfAF5uWgY8PwdcgrDUE%3D",
       "dealScore": 60,
-      "recommendation": "83% positive · 1K reviews · 17% off",
+      "recommendation": "83% positive · 1.1K reviews · 17% off",
       "genres": [
         "Action",
         "Adventure",
@@ -20225,7 +21605,7 @@
       "storeName": "WinGameStore",
       "dealId": "eyAvzEdZWoqqD4gxndXH4I9uOWY%2BPRsVpMhMQPyhAKA%3D",
       "dealScore": 60,
-      "recommendation": "73% positive · 592 reviews · 35% off",
+      "recommendation": "73% positive · 593 reviews · 35% off",
       "genres": [],
       "free": false
     },
@@ -20262,18 +21642,6 @@
       "dealId": "i4ZP53AKyrQ%2B55bb70dtiheBX9cGRAA6Ou0PKJe92SU%3D",
       "dealScore": 60,
       "recommendation": "92% positive · 9.1K reviews · 16% off",
-      "genres": [],
-      "free": false
-    },
-    {
-      "gameKey": "steam:1211020",
-      "title": "Wobbly Life",
-      "salePrice": 20.99,
-      "normalPrice": 24.99,
-      "storeName": "GameBillet",
-      "dealId": "Y05XYg3uC46WjXjeaeoZk4Rzt2rycKb0JY6VXzTHZH0%3D",
-      "dealScore": 60,
-      "recommendation": "97% positive · 18.8K reviews · 16% off",
       "genres": [],
       "free": false
     },
@@ -20333,7 +21701,7 @@
       "storeName": "IndieGala",
       "dealId": "UXQo6nkeNlmV5dZTdg%2Fl5M6vi1iA9DcGxtdMLecvqlQ%3D",
       "dealScore": 59,
-      "recommendation": "90% positive · 20.8K reviews · 20% off",
+      "recommendation": "90% positive · 20.9K reviews · 20% off",
       "genres": [],
       "free": false
     },
@@ -20359,6 +21727,23 @@
       "dealScore": 59,
       "recommendation": "76% positive · 143 reviews · 50% off",
       "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:4149040",
+      "title": "Drillbound",
+      "salePrice": 2.79,
+      "normalPrice": 3.99,
+      "storeName": "Fanatical",
+      "dealId": "x5ymUSX%2BBNDUhnFiqaK%2FRsOUMGUBAMxIqqWjCmxd6JU%3D",
+      "dealScore": 59,
+      "recommendation": "87% positive · 285 reviews · 30% off",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
       "free": false
     },
     {
@@ -20425,22 +21810,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:1903620",
-      "title": "Killer Frequency",
-      "salePrice": 20.69,
-      "normalPrice": 24.99,
-      "storeName": "GameBillet",
-      "dealId": "GSSlisd%2BgM9V5PeIHwn5e4W%2Bflc1D2dve7thYgArhCo%3D",
-      "dealScore": 59,
-      "recommendation": "92% positive · 3.9K reviews · 17% off",
-      "genres": [
-        "Adventure",
-        "Indie",
-        "Simulation"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:2759280",
       "title": "Kumitantei: Old-School Slaughter",
       "salePrice": 11.99,
@@ -20500,24 +21869,6 @@
       "genres": [
         "Indie",
         "Simulation"
-      ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:814370",
-      "title": "Monster Sanctuary",
-      "salePrice": 16.54,
-      "normalPrice": 19.99,
-      "storeName": "GameBillet",
-      "dealId": "gHjpw7WxvduENvZtKR8WJ3mxuP497aByLS9r2xb1vCI%3D",
-      "dealScore": 59,
-      "recommendation": "92% positive · 5K reviews · 17% off",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie",
-        "RPG",
-        "Strategy"
       ],
       "free": false
     },
@@ -20601,6 +21952,18 @@
       "dealId": "07artySfz1hf6ltZNnY%2BxHGSRLASDNdAvvdM2jTXOlo%3D",
       "dealScore": 59,
       "recommendation": "87% positive · 662 reviews · 85% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:5166890",
+      "title": "Post Office: Tidy Up!",
+      "salePrice": 4.11,
+      "normalPrice": 5.49,
+      "storeName": "Steam",
+      "dealId": "WdrCz3Mn92GAP1dQkjZPzGl7w0sfc4kyOiKfixHpFoY%3D",
+      "dealScore": 59,
+      "recommendation": "87% positive · 111 reviews · 25% off",
       "genres": [],
       "free": false
     },
@@ -20711,7 +22074,7 @@
       "storeName": "GameBillet",
       "dealId": "uhDOLRz4u60%2F2xFzrVa%2Fdlxfkvwf0uQ5aR%2BWdr3bjeA%3D",
       "dealScore": 59,
-      "recommendation": "93% positive · 680 reviews · 20% off",
+      "recommendation": "93% positive · 682 reviews · 20% off",
       "genres": [],
       "free": false
     },
@@ -20724,7 +22087,11 @@
       "dealId": "Z987PQtGeonVFSgV4N41DY2LQh6zfOjj5Of9T9pGWHc%3D",
       "dealScore": 59,
       "recommendation": "96% positive · 633 reviews · 17% off",
-      "genres": [],
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ],
       "free": false
     },
     {
@@ -20744,20 +22111,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:1016250",
-      "title": "100",
-      "salePrice": 0.98,
-      "normalPrice": 1.98,
-      "storeName": "Steam",
-      "dealId": "ERMikMAsz97qIae3R2BNMNSY8nVFgYDnqepcN9fNKec%3D",
-      "dealScore": 58,
-      "recommendation": "83% positive · 158 reviews · 51% off",
-      "genres": [
-        "Indie"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:2924860",
       "title": "Astrumis - Survive Together",
       "salePrice": 4.99,
@@ -20765,7 +22118,7 @@
       "storeName": "Epic Games Store",
       "dealId": "94CQ58Tyr1DrN%2BRWu9ZotsOGemtal%2F458iZBIkk8LCM%3D",
       "dealScore": 58,
-      "recommendation": "71% positive · 142 reviews · 50% off",
+      "recommendation": "70% positive · 143 reviews · 50% off",
       "genres": [],
       "free": false
     },
@@ -20904,7 +22257,7 @@
       "storeName": "Steam",
       "dealId": "7iVkAPXjN62fbzvNkxu4WiFpq7BZmkGJc%2FbBQrHDnxo%3D",
       "dealScore": 58,
-      "recommendation": "81% positive · 276 reviews · 30% off",
+      "recommendation": "81% positive · 277 reviews · 30% off",
       "genres": [],
       "free": false
     },
@@ -20928,23 +22281,11 @@
       "storeName": "Fanatical",
       "dealId": "i0d0ss%2FLxq6Z5vHqgbrLvEzpi5t5bgb77e2DflOuIU8%3D",
       "dealScore": 58,
-      "recommendation": "94% positive · 142 reviews · 25% off",
-      "genres": [],
-      "free": false
-    },
-    {
-      "gameKey": "steam:3500390",
-      "title": "Mega Man Star Force Legacy Collection",
-      "salePrice": 33.14,
-      "normalPrice": 39.99,
-      "storeName": "GameBillet",
-      "dealId": "KN3lITHAdlhqfOEdB2qZfR749LrF14bphm27XO%2BD4cM%3D",
-      "dealScore": 58,
-      "recommendation": "96% positive · 746 reviews · 17% off",
+      "recommendation": "94% positive · 143 reviews · 25% off",
       "genres": [
-        "Action",
-        "RPG",
-        "Strategy"
+        "Adventure",
+        "Casual",
+        "Indie"
       ],
       "free": false
     },
@@ -20992,29 +22333,12 @@
       "storeName": "Epic Games Store",
       "dealId": "ZsXUpf0SnAS%2FMJIrF0oTDmJdsHSTEcuvr2jucYXo3tw%3D",
       "dealScore": 58,
-      "recommendation": "75% positive · 729 reviews · 93% off",
+      "recommendation": "75% positive · 731 reviews · 93% off",
       "genres": [
         "Action",
         "Indie",
         "Racing",
         "Sports"
-      ],
-      "free": false
-    },
-    {
-      "gameKey": "steam:448510",
-      "title": "Overcooked",
-      "salePrice": 14.05,
-      "normalPrice": 16.99,
-      "storeName": "GameBillet",
-      "dealId": "KTeAjEfi9LSwEfnvX%2BJJmOZDQoEa6W65KFnqq7uQPgk%3D",
-      "dealScore": 58,
-      "recommendation": "91% positive · 4.8K reviews · 17% off",
-      "genres": [
-        "Action",
-        "Casual",
-        "Indie",
-        "Simulation"
       ],
       "free": false
     },
@@ -21038,7 +22362,7 @@
       "storeName": "Fanatical",
       "dealId": "HUw7wzdzEGBSo8d0od5PiLea7ecpnxrdcB9TxiwHvlY%3D",
       "dealScore": 58,
-      "recommendation": "70% positive · 335 reviews · 49% off",
+      "recommendation": "70% positive · 334 reviews · 49% off",
       "genres": [
         "Adventure",
         "Indie"
@@ -21070,6 +22394,23 @@
       "free": false
     },
     {
+      "gameKey": "steam:1318240",
+      "title": "Shields of Loyalty",
+      "salePrice": 8.69,
+      "normalPrice": 19.99,
+      "storeName": "Fanatical",
+      "dealId": "Lazm0lryql6qJeUnHxlqUm301g0KGINoYXP5hXUMJig%3D",
+      "dealScore": 58,
+      "recommendation": "76% positive · 134 reviews · 57% off",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Strategy"
+      ],
+      "free": false
+    },
+    {
       "gameKey": "steam:2512450",
       "title": "SoulQuest",
       "salePrice": 11.89,
@@ -21078,7 +22419,12 @@
       "dealId": "E%2BktfLkGAOGlaPRnob1Y%2F6GkV7cP0Uh1vXzMUBibs0o%3D",
       "dealScore": 58,
       "recommendation": "81% positive · 101 reviews · 41% off",
-      "genres": [],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
       "free": false
     },
     {
@@ -21101,8 +22447,10 @@
       "storeName": "Fanatical",
       "dealId": "riZ3cV%2F6Ht2CjMdMrugP80xSFVZpgg%2FsGBmv3764Dd8%3D",
       "dealScore": 58,
-      "recommendation": "90% positive · 429 reviews · 21% off",
-      "genres": [],
+      "recommendation": "90% positive · 430 reviews · 21% off",
+      "genres": [
+        "Action"
+      ],
       "free": false
     },
     {
@@ -21151,7 +22499,7 @@
       "storeName": "Fanatical",
       "dealId": "XrMkZnuThIEha%2FBg1A%2B7ME98vcOhCkRmuED%2BTEafmfQ%3D",
       "dealScore": 58,
-      "recommendation": "97% positive · 108 reviews · 15% off",
+      "recommendation": "96% positive · 127 reviews · 15% off",
       "genres": [
         "Action",
         "Adventure",
@@ -21232,6 +22580,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:1636030",
+      "title": "Crossfire: Sierra Squad",
+      "salePrice": 17.99,
+      "normalPrice": 29.99,
+      "storeName": "Steam",
+      "dealId": "XnInr2R1nB8uec4C1dwqCkGfqhPp51HqV80wfFhg%2FMs%3D",
+      "dealScore": 57,
+      "recommendation": "73% positive · 484 reviews · 40% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:3011850",
       "title": "CRUELTY",
       "salePrice": 3.49,
@@ -21270,7 +22630,10 @@
       "dealId": "l0ue3GctxzJRWg%2FSDmnb%2BwYGyWLNItssEc7OROabdww%3D",
       "dealScore": 57,
       "recommendation": "90% positive · 955 reviews · 18% off",
-      "genres": [],
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
       "free": false
     },
     {
@@ -21327,21 +22690,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:1154810",
-      "title": "Going Under",
-      "salePrice": 16.54,
-      "normalPrice": 19.99,
-      "storeName": "GameBillet",
-      "dealId": "W0OT%2Bz9odXzO9s0C6VcGaGD7e31f%2FWz66XkEFupAn8U%3D",
-      "dealScore": 57,
-      "recommendation": "92% positive · 2.2K reviews · 17% off",
-      "genres": [
-        "Action",
-        "Indie"
-      ],
-      "free": false
-    },
-    {
       "gameKey": "steam:2278790",
       "title": "Grapple Dogs: Cosmic Canines",
       "salePrice": 15.11,
@@ -21363,21 +22711,6 @@
       "dealScore": 57,
       "recommendation": "79% positive · 621 reviews · 40% off",
       "genres": [],
-      "free": false
-    },
-    {
-      "gameKey": "steam:1740720",
-      "title": "Have a Nice Death",
-      "salePrice": 20.99,
-      "normalPrice": 24.99,
-      "storeName": "GameBillet",
-      "dealId": "3uVZns0Noedz1RqdT60j5o94rNMyTbnUWZ6dd4EWjuo%3D",
-      "dealScore": 57,
-      "recommendation": "87% positive · 4.2K reviews · 16% off",
-      "genres": [
-        "Action",
-        "Indie"
-      ],
       "free": false
     },
     {
@@ -21429,18 +22762,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:1258590",
-      "title": "Locked Up",
-      "salePrice": 8.7,
-      "normalPrice": 12.99,
-      "storeName": "Steam",
-      "dealId": "Cmh%2BxxflzwIn4qLwE5%2BtgBx4doaFaXkD69TcruHJntg%3D",
-      "dealScore": 57,
-      "recommendation": "76% positive · 1.3K reviews · 33% off",
-      "genres": [],
-      "free": false
-    },
-    {
       "gameKey": "steam:5427110",
       "title": "Lost Bitcoin",
       "salePrice": 6.39,
@@ -21448,23 +22769,8 @@
       "storeName": "Steam",
       "dealId": "gwRCUhzLBAJWWyH349nTSugvyTosNF%2ByDxpJTjSAXOs%3D",
       "dealScore": 57,
-      "recommendation": "80% positive · 493 reviews · 20% off",
+      "recommendation": "80% positive · 663 reviews · 20% off",
       "genres": [],
-      "free": false
-    },
-    {
-      "gameKey": "steam:2852190",
-      "title": "MONSTER HUNTER STORIES 3: TWISTED REFLECTION",
-      "salePrice": 57.39,
-      "normalPrice": 69.99,
-      "storeName": "GreenManGaming",
-      "dealId": "Usz6coA0bBhWr1aulZNSj24Sr4%2FAorgr3kx%2FCB8uEGo%3D",
-      "dealScore": 57,
-      "recommendation": "81% positive · 2.7K reviews · 18% off",
-      "genres": [
-        "Adventure",
-        "RPG"
-      ],
       "free": false
     },
     {
@@ -21598,18 +22904,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:2407270",
-      "title": "AI LIMIT",
-      "salePrice": 29.39,
-      "normalPrice": 34.99,
-      "storeName": "GameBillet",
-      "dealId": "nocxXUrh%2By5hhjrWiOY%2BkQEbjOYdiJZIN8SzTdy9uOw%3D",
-      "dealScore": 56,
-      "recommendation": "91% positive · 3.9K reviews · 16% off",
-      "genres": [],
-      "free": false
-    },
-    {
       "gameKey": "steam:1919470",
       "title": "Atari 50: The Anniversary Celebration",
       "salePrice": 11.75,
@@ -21650,20 +22944,15 @@
       "free": false
     },
     {
-      "gameKey": "steam:1128920",
-      "title": "EVERSPACE 2",
-      "salePrice": 41.44,
-      "normalPrice": 49.99,
-      "storeName": "GameBillet",
-      "dealId": "ZBwE0Alg%2BgX0%2FCiuxwsQKKR6bzCDrAEVZi%2BByA8kaCM%3D",
+      "gameKey": "steam:1790930",
+      "title": "Crisol: Theater of Idols",
+      "salePrice": 17.53,
+      "normalPrice": 20.98,
+      "storeName": "Steam",
+      "dealId": "OdaEbZmI6dVmmQcs5v8UI1bJcFghIxxLZmavGiy2sdg%3D",
       "dealScore": 56,
-      "recommendation": "87% positive · 7.4K reviews · 17% off",
-      "genres": [
-        "Action",
-        "Adventure",
-        "RPG",
-        "Simulation"
-      ],
+      "recommendation": "79% positive · 1.6K reviews · 16% off",
+      "genres": [],
       "free": false
     },
     {
@@ -21674,7 +22963,7 @@
       "storeName": "GameBillet",
       "dealId": "ZwQ%2FQMG3612kov6QZtEnuYhwmgd2TH2Oimbq5857WOs%3D",
       "dealScore": 56,
-      "recommendation": "89% positive · 602 reviews · 17% off",
+      "recommendation": "89% positive · 603 reviews · 17% off",
       "genres": [],
       "free": false
     },
@@ -21703,19 +22992,15 @@
       "free": false
     },
     {
-      "gameKey": "steam:1839880",
-      "title": "King Of The Castle",
-      "salePrice": 8.24,
-      "normalPrice": 9.99,
-      "storeName": "GameBillet",
-      "dealId": "jLIUJERv%2FtAlJ65UEmhVkIyIVVRSxNX8ktlb%2FNkBz1U%3D",
+      "gameKey": "steam:2576200",
+      "title": "Into The Grid",
+      "salePrice": 11.86,
+      "normalPrice": 17.98,
+      "storeName": "Steam",
+      "dealId": "tXDTGcrt6JLlC55LLjMDWgjU8d8sPGgq9IAPSW9w%2BC0%3D",
       "dealScore": 56,
-      "recommendation": "89% positive · 1.4K reviews · 18% off",
-      "genres": [
-        "Casual",
-        "Indie",
-        "Strategy"
-      ],
+      "recommendation": "83% positive · 207 reviews · 34% off",
+      "genres": [],
       "free": false
     },
     {
@@ -21727,18 +23012,6 @@
       "dealId": "LdDBYa5ADj%2FgCgx32aBnwyXqHBss3zG5l6druMEdJoA%3D",
       "dealScore": 56,
       "recommendation": "78% positive · 206 reviews · 80% off",
-      "genres": [],
-      "free": false
-    },
-    {
-      "gameKey": "steam:1335790",
-      "title": "Operation: Tango",
-      "salePrice": 16.54,
-      "normalPrice": 19.99,
-      "storeName": "GameBillet",
-      "dealId": "cWDJykYQ5tSiXWakDy70cd1VN0eyFivejbBB31Qyh7U%3D",
-      "dealScore": 56,
-      "recommendation": "91% positive · 2.3K reviews · 17% off",
       "genres": [],
       "free": false
     },
@@ -21763,18 +23036,6 @@
       "dealId": "1YJJLEYuuQAh7wSJP%2FYBwck%2BM8ZCvRFrze%2FhvGju4ZI%3D",
       "dealScore": 56,
       "recommendation": "86% positive · 425 reviews · 17% off",
-      "genres": [],
-      "free": false
-    },
-    {
-      "gameKey": "steam:285310",
-      "title": "Rollercoaster Tycoon Deluxe",
-      "salePrice": 5.03,
-      "normalPrice": 5.99,
-      "storeName": "GameBillet",
-      "dealId": "%2BukvP2iag079nkpltWMHJmBjQQLkHUj%2BOOsVxJMHdjs%3D",
-      "dealScore": 56,
-      "recommendation": "94% positive · 5.6K reviews · 16% off",
       "genres": [],
       "free": false
     },
@@ -21827,6 +23088,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:2536720",
+      "title": "U.V.S. Nirmana",
+      "salePrice": 11.99,
+      "normalPrice": 14.99,
+      "storeName": "Steam",
+      "dealId": "AQF3pPf%2B4lYx%2B%2Bn7Sj1alroNgIldZjXvXW6EzJK9RdA%3D",
+      "dealScore": 56,
+      "recommendation": "88% positive · 237 reviews · 20% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:1583520",
       "title": "Under The Island",
       "salePrice": 16.69,
@@ -21835,7 +23108,12 @@
       "dealId": "2mPxObxt1yXVAgz62rwZi8l38Y7MmylVNcFY3XjvcYM%3D",
       "dealScore": 56,
       "recommendation": "92% positive · 485 reviews · 17% off",
-      "genres": [],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
       "free": false
     },
     {
@@ -21993,7 +23271,7 @@
       "storeName": "Steam",
       "dealId": "zKw5fhjecuGNtE5DVCbdHG4oG4L9Qg0KeS3QtUBt1sc%3D",
       "dealScore": 55,
-      "recommendation": "93% positive · 266 reviews · 25% off",
+      "recommendation": "94% positive · 267 reviews · 25% off",
       "genres": [],
       "free": false
     },
@@ -22010,18 +23288,6 @@
       "free": false
     },
     {
-      "gameKey": "steam:2261430",
-      "title": "LumenTale: Memories of Trey",
-      "salePrice": 20.69,
-      "normalPrice": 24.99,
-      "storeName": "GameBillet",
-      "dealId": "QN84juXIrKAjxgY%2BFf3bMwyTvzSnViN73%2By%2FeX3HNkw%3D",
-      "dealScore": 55,
-      "recommendation": "71% positive · 1.2K reviews · 17% off",
-      "genres": [],
-      "free": false
-    },
-    {
       "gameKey": "steam:3488640",
       "title": "Magical Blush",
       "salePrice": 12.59,
@@ -22030,6 +23296,18 @@
       "dealId": "%2FZMqGRPBuNLx8ROi%2BQe869EYqHL%2B2Ud%2BAhG%2Fc7Bqo%2B8%3D",
       "dealScore": 55,
       "recommendation": "91% positive · 106 reviews · 16% off",
+      "genres": [],
+      "free": false
+    },
+    {
+      "gameKey": "steam:2119830",
+      "title": "MISERY",
+      "salePrice": 19.33,
+      "normalPrice": 22.98,
+      "storeName": "Steam",
+      "dealId": "Z2W4rFXyEuvcGr7QnkKUx13%2FS9mEhJ2Y2E7AO%2FQ62KI%3D",
+      "dealScore": 55,
+      "recommendation": "84% positive · 8.6K reviews · 16% off",
       "genres": [],
       "free": false
     },
@@ -22074,6 +23352,18 @@
       "free": false
     },
     {
+      "gameKey": "steam:1603940",
+      "title": "Nuclear War Simulator",
+      "salePrice": 15.44,
+      "normalPrice": 29.99,
+      "storeName": "Fanatical",
+      "dealId": "nR8q2IqCCio%2BCqbsCiApgv02PkbDFyu63PT9A7k3C88%3D",
+      "dealScore": 55,
+      "recommendation": "70% positive · 249 reviews · 49% off",
+      "genres": [],
+      "free": false
+    },
+    {
       "gameKey": "steam:250580",
       "title": "Paranautical Activity Deluxe Atonement Edition",
       "salePrice": 0.99,
@@ -22107,20 +23397,6 @@
       "dealScore": 55,
       "recommendation": "80% positive · 3K reviews · 17% off",
       "genres": [],
-      "free": false
-    },
-    {
-      "gameKey": "steam:1421490",
-      "title": "Rise of the Triad: Ludicrous Edition",
-      "salePrice": 16.79,
-      "normalPrice": 19.99,
-      "storeName": "GameBillet",
-      "dealId": "ShLIi6ZSBNgD7zF99CE1pHw%2FtBfc%2FWIZRitCDGjBGpc%3D",
-      "dealScore": 55,
-      "recommendation": "93% positive · 690 reviews · 16% off",
-      "genres": [
-        "Action"
-      ],
       "free": false
     },
     {
